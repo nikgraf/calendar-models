@@ -1,0 +1,40 @@
+{
+  "asSaid": {
+    "day": 500,
+    "except": 213,
+    "lastDay": 56,
+    "lastLength": 20,
+    "lastMonthDay": 68,
+    "lastUnfit": 6,
+    "length": 109,
+    "monthDay": 538,
+    "noAlert": 92,
+    "noDay": 5904,
+    "offset": 91,
+    "shift": 71,
+    "timeUnfit": 47,
+    "unfit": 90
+  },
+  "byLanguage": {
+    "en": 8188,
+    "de": 6350
+  },
+  "first": 8451,
+  "later": 4046,
+  "nothing": 74,
+  "skipped": 1,
+  "finder": {
+    "left": 11,
+    "lengthLeftOut": 1453,
+    "sentences": 2041,
+    "skipped": 9
+  },
+  "left": 239,
+  "threads": 8452,
+  "train": 13812,
+  "valid": 726,
+  "votes": {
+    "apart": 3060,
+    "asked": 12498
+  }
+}
