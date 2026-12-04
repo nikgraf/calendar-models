@@ -112,6 +112,21 @@ phrase down. Counts are v3's:
 | `train.jsonl`, `valid.jsonl` | The chats the model was trained on (v3: 13,812) and checked on (726): the prompt the app sends, and the answer to learn. They come from 8,452 of the answered threads (239 are left out, a phrase of theirs being close to a bench case) and 2,041 of the finder's sentences. |
 | `stats.json` | Counts: by language, first phrases and follow-ups, how days and times were said, the finder's sentences, and since v3 the turns whose three answers were not all the same (3,060 of 12,498). |
 
+### For the next version (`data/v4/`)
+
+No v4 is trained or published. `data/v4/` keeps answers made after v3,
+so that they are not paid for twice: the 816 threads v3's run left
+unanswered, answered the same way on 2026-12-04 (three answers a turn,
+1,501 turns). `labelled.jsonl` and `said.jsonl` there are v3's files with
+those threads added at the end (9,507 threads answered; second answers
+for 18 more); every other file a run needs is v3's.
+
+The threads left were not a random part. 780 of them are German threads
+of six kinds of edit to a draft (a time shifted, alerts, to-do or event,
+a new title, guests, repeats), whose briefs come last in their round. So
+v3's run answered 7 of 900 such threads of the earlier rounds in German
+and 785 of 900 in English; with `data/v4/` it is 787 and 820.
+
 ## How to ask it
 
 One user turn, thinking off (`enable_thinking: false` in the chat
@@ -290,6 +305,9 @@ model, and follow-ups are short and alike.
 - An hour said without a part of the day ("at 7", "um halb sechs") is
   sometimes read twelve hours off, in v3 too: the teacher's own answers
   waver where both hours are plausible.
+- v3 was shown few German follow-ups that edit a draft (a time shifted,
+  alerts, to-do or event, a new title, guests, repeats): about 150
+  German threads against about 920 English ones (`data/v4/`, above).
 - v1 and v2 put days said as a span on one day; v3 writes a last day.
 - v1 was never taught to turn notifications off ("no reminder"); v2 and
   v3 were.
