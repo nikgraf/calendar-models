@@ -1,0 +1,46 @@
+{
+  "ask": {
+    "followUps": 450,
+    "left": 0,
+    "nothing": 110,
+    "questions": 1575
+  },
+  "asSaid": {
+    "day": 510,
+    "except": 215,
+    "lastDay": 56,
+    "lastLength": 20,
+    "lastMonthDay": 68,
+    "lastUnfit": 6,
+    "length": 147,
+    "monthDay": 574,
+    "noAlert": 157,
+    "noDay": 6714,
+    "offset": 91,
+    "shift": 149,
+    "timeUnfit": 51,
+    "unfit": 93
+  },
+  "byLanguage": {
+    "en": 9248,
+    "de": 8816
+  },
+  "first": 9267,
+  "later": 4731,
+  "nothing": 80,
+  "skipped": 1,
+  "finder": {
+    "left": 11,
+    "lengthLeftOut": 1453,
+    "sentences": 2041,
+    "skipped": 9
+  },
+  "left": 239,
+  "threads": 9268,
+  "train": 17154,
+  "valid": 910,
+  "votes": {
+    "apart": 3364,
+    "asked": 13999
+  }
+}

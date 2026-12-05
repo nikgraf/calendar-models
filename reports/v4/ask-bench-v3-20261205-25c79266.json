@@ -1,0 +1,2196 @@
+{
+  "cases": [
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-latest-lunch-sarah",
+      "lang": "en",
+      "ms": 136,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last have lunch with Sarah?",
+      "text": "When did I last have lunch with Sarah?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-latest-dentist",
+      "lang": "en",
+      "ms": 97,
+      "prompt": "Calendar question as JSON.\nQuestion: When was I last at the dentist?",
+      "text": "When was I last at the dentist?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-latest-swimming",
+      "lang": "en",
+      "ms": 95,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last go swimming?",
+      "text": "When did I last go swimming?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-latest-haircut",
+      "lang": "en",
+      "ms": 95,
+      "prompt": "Calendar question as JSON.\nQuestion: when was my last haircut",
+      "text": "when was my last haircut"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-latest-mom",
+      "lang": "en",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last visit Mom?",
+      "text": "When did I last visit Mom?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-latest-call-tom",
+      "lang": "en",
+      "ms": 93,
+      "prompt": "Calendar question as JSON.\nQuestion: last time I had a call with Tom?",
+      "text": "last time I had a call with Tom?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-latest-rent",
+      "lang": "en",
+      "ms": 95,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last pay the rent?",
+      "text": "When did I last pay the rent?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Last vet visit for Bella"
+      },
+      "blind": false,
+      "id": "en-latest-vet-bella",
+      "lang": "en",
+      "ms": 144,
+      "prompt": "Calendar question as JSON.\nQuestion: Last vet visit for Bella?",
+      "text": "Last vet visit for Bella?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-next-dentist",
+      "lang": "en",
+      "ms": 96,
+      "prompt": "Calendar question as JSON.\nQuestion: When is my next dentist appointment?",
+      "text": "When is my next dentist appointment?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Lunch with Sam",
+        "startTime": "12:30",
+        "timeAssumed": true
+      },
+      "blind": false,
+      "id": "en-next-lunch-sam",
+      "lang": "en",
+      "ms": 251,
+      "prompt": "Calendar question as JSON.\nQuestion: When is my next lunch with Sam?",
+      "text": "When is my next lunch with Sam?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-next-flight",
+      "lang": "en",
+      "ms": 96,
+      "prompt": "Calendar question as JSON.\nQuestion: When's my next flight?",
+      "text": "When's my next flight?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-next-board",
+      "lang": "en",
+      "ms": 96,
+      "prompt": "Calendar question as JSON.\nQuestion: next board meeting?",
+      "text": "next board meeting?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-next-piano-emma",
+      "lang": "en",
+      "ms": 97,
+      "prompt": "Calendar question as JSON.\nQuestion: When does Emma have piano next?",
+      "text": "When does Emma have piano next?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-next-parents-evening",
+      "lang": "en",
+      "ms": 97,
+      "prompt": "Calendar question as JSON.\nQuestion: When is the next parents' evening at school?",
+      "text": "When is the next parents' evening at school?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Gym",
+        "repeat": {
+          "freq": "yearly"
+        }
+      },
+      "blind": false,
+      "id": "en-count-gym-year",
+      "lang": "en",
+      "ms": 180,
+      "prompt": "Calendar question as JSON.\nQuestion: How often did I go to the gym this year?",
+      "text": "How often did I go to the gym this year?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-count-tennis-month",
+      "lang": "en",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: How many times did I play tennis last month?",
+      "text": "How many times did I play tennis last month?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Lunch with Anna",
+        "date": "2023-10-01",
+        "startTime": "12:30",
+        "timeAssumed": true,
+        "repeat": {
+          "freq": "monthly",
+          "byDay": [
+            "10"
+          ]
+        }
+      },
+      "blind": false,
+      "id": "en-count-lunch-anna-october",
+      "lang": "en",
+      "ms": 492,
+      "prompt": "Calendar question as JSON.\nQuestion: How many lunches did I have with Anna in October?",
+      "text": "How many lunches did I have with Anna in October?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Standups",
+        "date": "2025-01-01",
+        "endDate": "2025-01-07"
+      },
+      "blind": false,
+      "id": "en-count-standups-week",
+      "lang": "en",
+      "ms": 357,
+      "prompt": "Calendar question as JSON.\nQuestion: how many standups this week",
+      "text": "how many standups this week"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Running",
+        "date": "2025-01-01",
+        "repeat": {
+          "freq": "monthly"
+        }
+      },
+      "blind": false,
+      "id": "en-count-running-3-months",
+      "lang": "en",
+      "ms": 295,
+      "prompt": "Calendar question as JSON.\nQuestion: How often have I been running in the past 3 months?",
+      "text": "How often have I been running in the past 3 months?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Meeting with Jonas",
+        "date": "2023-01-01",
+        "repeat": {
+          "freq": "yearly"
+        }
+      },
+      "blind": false,
+      "id": "en-count-meetings-jonas-year",
+      "lang": "en",
+      "ms": 318,
+      "prompt": "Calendar question as JSON.\nQuestion: How many meetings did I have with Jonas this year?",
+      "text": "How many meetings did I have with Jonas this year?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-count-todos-last-month",
+      "lang": "en",
+      "ms": 105,
+      "prompt": "Calendar question as JSON.\nQuestion: How many to-dos did I have last month?",
+      "text": "How many to-dos did I have last month?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-next-week",
+      "lang": "en",
+      "ms": 105,
+      "prompt": "Calendar question as JSON.\nQuestion: What's on next week?",
+      "text": "What's on next week?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-tomorrow",
+      "lang": "en",
+      "ms": 108,
+      "prompt": "Calendar question as JSON.\nQuestion: What do I have tomorrow?",
+      "text": "What do I have tomorrow?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-anna-tomorrow",
+      "lang": "en",
+      "ms": 106,
+      "prompt": "Calendar question as JSON.\nQuestion: Am I seeing Anna tomorrow?",
+      "text": "Am I seeing Anna tomorrow?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-march",
+      "lang": "en",
+      "ms": 106,
+      "prompt": "Calendar question as JSON.\nQuestion: Show me everything in March",
+      "text": "Show me everything in March"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-vienna-last-year",
+      "lang": "en",
+      "ms": 109,
+      "prompt": "Calendar question as JSON.\nQuestion: Which trips to Vienna did I take last year?",
+      "text": "Which trips to Vienna did I take last year?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-yesterday",
+      "lang": "en",
+      "ms": 108,
+      "prompt": "Calendar question as JSON.\nQuestion: what happened yesterday",
+      "text": "what happened yesterday"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-last-friday",
+      "lang": "en",
+      "ms": 105,
+      "prompt": "Calendar question as JSON.\nQuestion: What did I do last Friday?",
+      "text": "What did I do last Friday?"
+    },
+    {
+      "failed": [
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Doctor visits",
+        "date": "01-01",
+        "endDate": "03-31"
+      },
+      "blind": false,
+      "id": "en-list-doctor-span",
+      "lang": "en",
+      "ms": 274,
+      "prompt": "Calendar question as JSON.\nQuestion: Show me all doctor visits between January and March",
+      "text": "Show me all doctor visits between January and March"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-concerts-last-year",
+      "lang": "en",
+      "ms": 106,
+      "prompt": "Calendar question as JSON.\nQuestion: Which concerts did I go to last year?",
+      "text": "Which concerts did I go to last year?"
+    },
+    {
+      "failed": [
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Yoga classes",
+        "date": "2025-08-29",
+        "endDate": "2025-08-31"
+      },
+      "blind": false,
+      "id": "en-list-yoga-last-week",
+      "lang": "en",
+      "ms": 379,
+      "prompt": "Calendar question as JSON.\nQuestion: Show me my yoga classes from last week",
+      "text": "Show me my yoga classes from last week"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-calendar-work-tomorrow",
+      "lang": "en",
+      "ms": 114,
+      "prompt": "Calendar question as JSON.\nQuestion: What's on my work calendar tomorrow?",
+      "text": "What's on my work calendar tomorrow?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-calendar-family-next-week",
+      "lang": "en",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: What's on the family calendar next week?",
+      "text": "What's on the family calendar next week?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-calendar-football-game",
+      "lang": "en",
+      "ms": 106,
+      "prompt": "Calendar question as JSON.\nQuestion: When is the next game on the football club calendar?",
+      "text": "When is the next game on the football club calendar?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-list-groceries",
+      "lang": "en",
+      "ms": 105,
+      "prompt": "Calendar question as JSON.\nQuestion: What's still on my groceries list?",
+      "text": "What's still on my groceries list?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-kind-todos-this-week",
+      "lang": "en",
+      "ms": 100,
+      "prompt": "Calendar question as JSON.\nQuestion: Which to-dos are due this week?",
+      "text": "Which to-dos are due this week?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-kind-appointments-tomorrow",
+      "lang": "en",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Do I have any appointments tomorrow?",
+      "text": "Do I have any appointments tomorrow?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-latest-zahnarzt",
+      "lang": "de",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war ich zuletzt beim Zahnarzt?",
+      "text": "Wann war ich zuletzt beim Zahnarzt?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-latest-oma",
+      "lang": "de",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann habe ich Oma das letzte Mal besucht?",
+      "text": "Wann habe ich Oma das letzte Mal besucht?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-latest-friseur",
+      "lang": "de",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war mein letzter Friseurtermin?",
+      "text": "Wann war mein letzter Friseurtermin?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-latest-laufen",
+      "lang": "de",
+      "ms": 107,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war ich das letzte Mal laufen?",
+      "text": "Wann war ich das letzte Mal laufen?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-latest-essen-lisa",
+      "lang": "de",
+      "ms": 98,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war ich zuletzt mit Lisa essen?",
+      "text": "Wann war ich zuletzt mit Lisa essen?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-latest-steuer",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann habe ich zuletzt die Steuer gemacht?",
+      "text": "Wann habe ich zuletzt die Steuer gemacht?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-next-elternabend",
+      "lang": "de",
+      "ms": 100,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann ist der nächste Elternabend?",
+      "text": "Wann ist der nächste Elternabend?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-next-training",
+      "lang": "de",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann habe ich das nächste Mal Training?",
+      "text": "Wann habe ich das nächste Mal Training?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-next-flug",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann geht mein nächster Flug?",
+      "text": "Wann geht mein nächster Flug?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-next-physio",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Nächster Physiotermin?",
+      "text": "Nächster Physiotermin?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-next-jour-fixe",
+      "lang": "de",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann ist der nächste Jour fixe mit Markus?",
+      "text": "Wann ist der nächste Jour fixe mit Markus?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-next-fussballspiel-max",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann ist das nächste Fußballspiel von Max?",
+      "text": "Wann ist das nächste Fußballspiel von Max?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Schwimmen",
+        "date": "2024"
+      },
+      "blind": false,
+      "id": "de-count-schwimmen-jahr",
+      "lang": "de",
+      "ms": 199,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft war ich dieses Jahr schwimmen?",
+      "text": "Wie oft war ich dieses Jahr schwimmen?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-count-zahnarzt-heuer",
+      "lang": "de",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft war ich heuer beim Zahnarzt?",
+      "text": "Wie oft war ich heuer beim Zahnarzt?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-count-meetings-letzte-woche",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie viele Meetings hatte ich letzte Woche?",
+      "text": "Wie viele Meetings hatte ich letzte Woche?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-count-tennis-monat",
+      "lang": "de",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft habe ich letzten Monat Tennis gespielt?",
+      "text": "Wie oft habe ich letzten Monat Tennis gespielt?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Yoga",
+        "date": "2025-12-31",
+        "endDate": "2026-01-03"
+      },
+      "blind": false,
+      "id": "de-count-yoga-3-monate",
+      "lang": "de",
+      "ms": 348,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft war ich in den letzten 3 Monaten beim Yoga?",
+      "text": "Wie oft war ich in den letzten 3 Monaten beim Yoga?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-count-todos-monat",
+      "lang": "de",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie viele To-dos hatte ich letzten Monat?",
+      "text": "Wie viele To-dos hatte ich letzten Monat?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-list-morgen",
+      "lang": "de",
+      "ms": 97,
+      "prompt": "Calendar question as JSON.\nQuestion: Was steht morgen an?",
+      "text": "Was steht morgen an?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-list-naechste-woche",
+      "lang": "de",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: Was habe ich nächste Woche vor?",
+      "text": "Was habe ich nächste Woche vor?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-list-gestern",
+      "lang": "de",
+      "ms": 105,
+      "prompt": "Calendar question as JSON.\nQuestion: Was war gestern los?",
+      "text": "Was war gestern los?"
+    },
+    {
+      "failed": [
+        "days"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Termin",
+        "date": "2023-03"
+      },
+      "blind": false,
+      "id": "de-list-maerz",
+      "lang": "de",
+      "ms": 221,
+      "prompt": "Calendar question as JSON.\nQuestion: Zeig mir alle Termine im März",
+      "text": "Zeig mir alle Termine im März"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-list-anna-uebermorgen",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Treffe ich übermorgen Anna?",
+      "text": "Treffe ich übermorgen Anna?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-list-letzten-freitag",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Was hatte ich letzten Freitag?",
+      "text": "Was hatte ich letzten Freitag?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-list-konzerte-letztes-jahr",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Bei welchen Konzerten war ich letztes Jahr?",
+      "text": "Bei welchen Konzerten war ich letztes Jahr?"
+    },
+    {
+      "failed": [
+        "words",
+        "days"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "title": "Arzttermine",
+        "date": "01",
+        "endDate": "03"
+      },
+      "blind": false,
+      "id": "de-list-arzt-span",
+      "lang": "de",
+      "ms": 226,
+      "prompt": "Calendar question as JSON.\nQuestion: Zeig mir alle Arzttermine zwischen Jänner und März",
+      "text": "Zeig mir alle Arzttermine zwischen Jänner und März"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-calendar-arbeit-morgen",
+      "lang": "de",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nQuestion: Was steht morgen im Arbeitskalender?",
+      "text": "Was steht morgen im Arbeitskalender?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-calendar-familie-woche",
+      "lang": "de",
+      "ms": 98,
+      "prompt": "Calendar question as JSON.\nQuestion: Was ist nächste Woche im Familienkalender?",
+      "text": "Was ist nächste Woche im Familienkalender?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-list-einkauf",
+      "lang": "de",
+      "ms": 100,
+      "prompt": "Calendar question as JSON.\nQuestion: Was steht noch auf der Einkaufsliste?",
+      "text": "Was steht noch auf der Einkaufsliste?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-kind-aufgaben-woche",
+      "lang": "de",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nQuestion: Welche Aufgaben sind diese Woche fällig?",
+      "text": "Welche Aufgaben sind diese Woche fällig?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-kind-termine-morgen",
+      "lang": "de",
+      "ms": 97,
+      "prompt": "Calendar question as JSON.\nQuestion: Habe ich morgen Termine?",
+      "text": "Habe ich morgen Termine?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-nothing-thanks",
+      "lang": "en",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nQuestion: Thanks, that's all",
+      "text": "Thanks, that's all"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-nothing-weather",
+      "lang": "en",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: What's the weather like tomorrow?",
+      "text": "What's the weather like tomorrow?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-nothing-joke",
+      "lang": "en",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nQuestion: Tell me a joke",
+      "text": "Tell me a joke"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-nothing-danke",
+      "lang": "de",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: Danke dir!",
+      "text": "Danke dir!"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-nothing-uhrzeit",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie spät ist es?",
+      "text": "Wie spät ist es?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-nothing-hallo",
+      "lang": "de",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: Hallo, wie geht's?",
+      "text": "Hallo, wie geht's?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-follow-lunch-sarah-year",
+      "lang": "en",
+      "ms": 106,
+      "prompt": "Calendar question as JSON.\nAsked before: When did I last have lunch with Sarah?\nPlan: {\"words\":\"lunch sarah\",\"answer\":\"latest\"}\nNow: And how often this year?",
+      "text": "And how often this year?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-follow-dentist-last",
+      "lang": "en",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nAsked before: When is my next dentist appointment?\nPlan: {\"words\":\"dentist\",\"answer\":\"next\"}\nNow: and the last one?",
+      "text": "and the last one?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-follow-anna-where",
+      "lang": "en",
+      "ms": 104,
+      "prompt": "Calendar question as JSON.\nAsked before: When did I last see Anna?\nPlan: {\"words\":\"anna\",\"answer\":\"latest\"}\nNow: Where was that?",
+      "text": "Where was that?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-follow-swimming-this-month",
+      "lang": "en",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nAsked before: How many times did I go swimming last month?\nPlan: {\"words\":\"swimming\",\"when\":\"last month\",\"answer\":\"count\"}\nNow: And this month?",
+      "text": "And this month?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-follow-next-week-work",
+      "lang": "en",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nAsked before: What's on next week?\nPlan: {\"when\":\"next week\",\"answer\":\"list\"}\nNow: only the work ones",
+      "text": "only the work ones"
+    },
+    {
+      "failed": [
+        "days"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "task",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "task",
+        "date": "2025-01-01",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-follow-todos-next-week",
+      "lang": "en",
+      "ms": 239,
+      "prompt": "Calendar question as JSON.\nAsked before: Show me my to-dos for this week\nPlan: {\"kind\":\"task\",\"when\":\"this week\",\"answer\":\"list\"}\nNow: what about next week?",
+      "text": "what about next week?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-follow-football-november",
+      "lang": "en",
+      "ms": 105,
+      "prompt": "Calendar question as JSON.\nAsked before: When is the next football training?\nPlan: {\"words\":\"football training\",\"answer\":\"next\"}\nNow: how many were there in November?",
+      "text": "how many were there in November?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-follow-zahnarzt-naechster",
+      "lang": "de",
+      "ms": 104,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann war ich zuletzt beim Zahnarzt?\nPlan: {\"words\":\"zahnarzt\",\"answer\":\"latest\"}\nNow: Und wann ist der nächste Termin?",
+      "text": "Und wann ist der nächste Termin?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-follow-training-monat",
+      "lang": "de",
+      "ms": 101,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann habe ich das nächste Mal Training?\nPlan: {\"words\":\"training\",\"answer\":\"next\"}\nNow: Und wie oft war ich letzten Monat?",
+      "text": "Und wie oft war ich letzten Monat?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "jonas meeting"
+      },
+      "answer": {
+        "words": "meeting jonas",
+        "invite": [
+          "Lena"
+        ]
+      },
+      "blind": false,
+      "id": "de-follow-jonas-lena",
+      "lang": "de",
+      "ms": 147,
+      "prompt": "Calendar question as JSON.\nAsked before: Wie oft hatte ich dieses Jahr ein Meeting mit Jonas?\nPlan: {\"words\":\"meeting jonas\",\"when\":\"dieses Jahr\",\"answer\":\"count\"}\nNow: Und mit Lena?",
+      "text": "Und mit Lena?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "words": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "days": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "calendar": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "kind": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name."
+      },
+      "answer": {
+        "when": "morgenüber",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-follow-morgen-uebermorgen",
+      "lang": "de",
+      "ms": 138,
+      "prompt": "Calendar question as JSON.\nAsked before: Was steht morgen an?\nPlan: {\"when\":\"morgen\",\"answer\":\"list\"}\nNow: Und übermorgen?",
+      "text": "Und übermorgen?"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: That couldn't be read — try rephrasing.",
+        "words": "refused: That couldn't be read — try rephrasing.",
+        "days": "refused: That couldn't be read — try rephrasing.",
+        "calendar": "refused: That couldn't be read — try rephrasing.",
+        "kind": "refused: That couldn't be read — try rephrasing."
+      },
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-follow-friseur-danke",
+      "lang": "de",
+      "ms": 104,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann ist mein nächster Termin beim Friseur?\nPlan: {\"words\":\"friseur\",\"answer\":\"next\"}\nNow: Danke!",
+      "text": "Danke!"
+    }
+  ],
+  "pipeline": "tuned",
+  "provider": "openai:assistant-v3",
+  "score": {
+    "cases": 0,
+    "fields": {
+      "answer": 5,
+      "words": 2,
+      "days": 2,
+      "calendar": 15,
+      "kind": 5
+    },
+    "total": 86
+  },
+  "settings": "http://127.0.0.1:8090/v1; tuned prompt v3",
+  "sha": "25c79266",
+  "timeZone": "Europe/Vienna",
+  "today": "2026-11-25",
+  "when": "2026-12-05T13:27:48.800Z"
+}
