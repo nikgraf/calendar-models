@@ -1,0 +1,112 @@
+{
+  "ask": {
+    "acts": 191,
+    "followUps": 675,
+    "left": 3,
+    "nothing": 161,
+    "questions": 1774
+  },
+  "asSaid": {
+    "day": 564,
+    "except": 215,
+    "lastDay": 57,
+    "lastLength": 20,
+    "lastMonthDay": 68,
+    "lastUnfit": 6,
+    "length": 147,
+    "monthDay": 609,
+    "noAlert": 157,
+    "noDay": 7263,
+    "offset": 94,
+    "shift": 149,
+    "timeUnfit": 50,
+    "unfit": 142
+  },
+  "byFocus": {
+    "chatty": 458,
+    "allDay": 461,
+    "clock": 434,
+    "long": 444,
+    "days": 441,
+    "short": 368,
+    "people": 452,
+    "ranges": 475,
+    "meals": 464,
+    "repeats": 443,
+    "followUps": 599,
+    "places": 453,
+    "notes": 473,
+    "hard": 404,
+    "farDays": 435,
+    "renames": 692,
+    "ruledOut": 461,
+    "guestEdits": 475,
+    "kindSwitch": 548,
+    "shifts": 470,
+    "alertEdits": 528,
+    "repeatEdits": 568,
+    "errands": 371,
+    "guestTurns": 445,
+    "journeys": 353,
+    "outings": 365,
+    "laterTurns": 503,
+    "narrowing": 424,
+    "todoPlaces": 344,
+    "spans": 374,
+    "typos": 256,
+    "calendars": 309,
+    "again": 547,
+    "lists": 398
+  },
+  "byJob": {
+    "ask": {
+      "en": 1212,
+      "de": 1237
+    },
+    "draft": {
+      "en": 7595,
+      "de": 7640
+    },
+    "finder": {
+      "en": 1403,
+      "de": 926
+    }
+  },
+  "byLanguage": {
+    "en": 10210,
+    "de": 9803
+  },
+  "containers": {
+    "lines": {
+      "both": 5790,
+      "calendars": 3682,
+      "lists": 2220,
+      "none": 3543
+    },
+    "named": {
+      "calendar": 165,
+      "list": 219,
+      "lost": 0
+    },
+    "savedTurns": 226
+  },
+  "first": 10026,
+  "later": 5209,
+  "nothing": 84,
+  "skipped": 1,
+  "finder": {
+    "left": 11,
+    "lengthLeftOut": 1482,
+    "sentences": 2329,
+    "skipped": 9,
+    "untitled": 382
+  },
+  "left": 253,
+  "threads": 10027,
+  "train": 19002,
+  "valid": 1011,
+  "votes": {
+    "apart": 3645,
+    "asked": 15236
+  }
+}

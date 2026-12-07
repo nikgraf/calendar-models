@@ -2,10 +2,12 @@
 
 A small language model that reads what a person says to a calendar app and
 writes it as JSON: the calendar entry for "Lunch with Tom tomorrow at 1",
-then "make it 2", "invite Anna", "every Friday except in August"; and,
-since v2, what to search for in "find 90 minutes for focus next week,
-mornings"; and, since v4, what to look up for "when did I last have lunch
-with Sarah?". It is [Qwen3.5 0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B)
+then "make it 2", "invite Anna", "every Friday except in August"; since
+v2, what to search for in "find 90 minutes for focus next week,
+mornings"; since v4, what to look up for "when did I last have lunch
+with Sarah?"; and, since v5, the calendar or list the words name ("put
+it in my Work calendar") and what to do with an entry a question found
+("plan another one next Friday"). It is [Qwen3.5 0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B)
 fine-tuned for these jobs, told which one by the prompt's first line,
 and it runs in [Solunivo](https://solunivo.com)'s Assistant, its find a
 time and Ask your calendar through llama.cpp: on the iPhone with
@@ -20,6 +22,8 @@ file the app downloads, and the adapter it was made from.
 
 | Version | File | Bytes | SHA-256 |
 | --- | --- | --- | --- |
+| v5 | `solunivo-assistant-q8_0.gguf` | 833,590,240 | `6a9eb74437d06513d161113a84c02ad3506ee9541339ad3daf7949a02d91152c` |
+| v5 | `solunivo-assistant-lora.zip` | 40,029,991 | `04ddd2ea9b02fafeadf7fb81ad55d363053523093cec1076866aa2d89a37d793` |
 | v4 | `solunivo-assistant-q8_0.gguf` | 833,590,240 | `6e00022a5a16cff634c05d5576c6f7abd68c16f1a9d59d72cd147ccba5f318a0` |
 | v4 | `solunivo-assistant-lora.zip` | 40,025,472 | `43b238b186156a0509155ddf449a962c5a51d801de9d1f716d16575ab3a121c1` |
 | v3 | `solunivo-assistant-q8_0.gguf` | 833,590,240 | `0eeb51dc151ad1963fa5742b50db2d0c1fb8a0602ce725f37df81243bdf4e545` |
@@ -29,16 +33,16 @@ file the app downloads, and the adapter it was made from.
 | v1 | `solunivo-assistant-q8_0.gguf` | 833,592,288 | `954ca95027feb405e2f98ef26fdeb0814d2fdbf4bd2ebddbeb9e9c321ba838d3` |
 | v1 | `solunivo-assistant-lora.zip` | 40,055,673 | `2817c38384c3bf2bc57532b8cd4a179c07357a4a9b9e5841bdcf34dbe5cac65a` |
 
-GGUF, quantized to Q8_0 with llama.cpp. v3 and v4 were converted and
+GGUF, quantized to Q8_0 with llama.cpp. v3, v4 and v5 were converted and
 quantized with the commit llama.rn 0.13.0-rc.12 vendors (`ef3848f9`), v1
 and v2 with v0.8.0 (`8642541`), the version llama.rn vendored then. The later
 converter writes each recurrent layer's two pairs of input projections as
-one tensor a pair (v3's and v4's files have 299 tensors, v2's 335): a
+one tensor a pair (the files since v3 have 299 tensors, v2's 335): a
 llama.cpp from before that layout may not read them.
 
 The zip holds the LoRA adapter as [mlx-lm](https://github.com/ml-explore/mlx-lm)
 wrote it (`adapters.safetensors`, `adapter_config.json`) and, for v1 and
-v2, its training settings (`lora.yaml`; v3's and v4's are in their
+v2, its training settings (`lora.yaml`; those of v3 on are in their
 `adapter_config.json` and in `train/lora.yaml` of nikgraf/calendar).
 Written into the base model at revision `2fc0636` with `fuse_hf.py` (in
 nikgraf/calendar, below), it gives the very weights the GGUF was converted
@@ -49,7 +53,9 @@ In this repository, per version:
 - `data/<version>/`: the training data (see below).
 - `reports/<version>/`: the bench reports the scores below come from,
   which the bench can compare a later model with (`MODEL_BENCH_COMPARE`),
-  and the model's answers to the held-back turns
+  and the model's answers to the held-back turns. Since v5 a case kept
+  unseen shows only whether it passed: its words, its id and the
+  model's answer stay out, as in every table the bench prints
   (`held-back-answers.jsonl`: the prompt, the teacher's answer as `want`,
   the model's as `got`).
 
@@ -58,27 +64,34 @@ In this repository, per version:
 - **Base model:** `Qwen/Qwen3.5-0.8B` at revision `2fc0636`, Apache License
   2.0, by the Qwen team (Alibaba Cloud).
 - **What was changed:** a LoRA (rank 16, every layer; batches of 4
-  examples, gradients summed over two; three passes: 12,867 batches for
-  v4, 10,360 for v3, 8,328 for v2, 4,496 for v1) was trained on the examples below with
+  examples, gradients summed over two; three passes: 14,252 batches for
+  v5, 12,867 for v4, 10,360 for v3, 8,328 for v2, 4,496 for v1) was
+  trained on the examples below with
   [mlx-lm](https://github.com/ml-explore/mlx-lm), merged into the base
   weights, converted to GGUF and quantized. The tokenizer and chat template
-  are the base model's. v4's adapter is the one saved at batch 12,000: of
+  are the base model's. v5's adapter is its run's last: of the eight
+  looked at, it agreed most often on the held-back turns, as often as
+  any on find-a-time sentences and one question short of the most. v4's
+  adapter is the one saved at batch 12,000: of
   the nine looked at, it agreed most often on find-a-time sentences and,
   with one other, most often in all. v3's is the one saved at batch
   10,200: of the eight looked at, it agreed most often with the held-back
   answers.
   v2's is its run's last; the checkpoint with the lowest validation loss
   agreed less often with the held-back answers.
-- **Training data:** v4: 17,154 examples (910 more held back to check the
-  result): 13,287 first phrases and follow-ups to a draft, 1,939
-  find-a-time sentences, 1,928 questions. v3: 13,812 examples (726 held
+- **Training data:** v5: 19,002 examples (1,011 more held back to check
+  the result): 14,461 first phrases and follow-ups to a draft, 2,212
+  find-a-time sentences, 2,329 questions. v4: 17,154 examples (910 held
+  back): 13,287, 1,939 and 1,928. v3: 13,812 examples (726 held
   back): 11,873 and 1,939. v2: 11,103 examples (598 held back): 9,155 and
   1,948. v1: 5,994 turns (330 held back). English and German. All of it
-  is synthetic. The phrases, and the made-up people and places in them,
-  were written by DeepSeek V4-Pro from written briefs; the answers by
+  is synthetic. The phrases, the made-up people and places in them and,
+  since v5, the names of calendars and lists were written by DeepSeek
+  V4-Pro from written briefs; the answers by
   DeepSeek V4-Flash with brief thinking, through DeepSeek's own API, in
   November 2026 and, for v3's new phrases, all of its answers to a
-  calendar phrase and v4's questions, December 2026. Since v3 an answer
+  calendar phrase, v4's questions and v5's new threads, December 2026.
+  Since v3 an answer
   is the one most of three of the teacher's answers agree on, part by
   part. DeepSeek V4's weights are
   MIT-licensed, and DeepSeek's Open Platform Terms of Service (effective
@@ -91,7 +104,7 @@ In this repository, per version:
   `apps/desktop/e2e/bench/` (`train/README.md`), and the code that asks it
   in the app is `packages/ai/src/tuned.ts`.
 
-## The training data (`data/v4/`, `data/v3/`, `data/v2/`, `data/v1/`)
+## The training data (`data/v5/`, `data/v4/`, `data/v3/`, `data/v2/`, `data/v1/`)
 
 Each step's output, in the order the steps ran (`train/README.md` in
 nikgraf/calendar says how each was made). v2 keeps v1's threads and adds
@@ -112,21 +125,34 @@ adds the 816 threads v3's run left unanswered (answered the same way on
 2026-12-04), and adds Ask your calendar's questions: 1,760 threads from
 88 briefs (two languages, four ways of asking, from the latest, the next,
 how many and a list to calendars, kinds, spans of days, follow-ups and
-words that ask nothing), 1,575 of them kept and answered. Counts are
-v4's:
+words that ask nothing), 1,575 of them kept and answered. v5 keeps v4's
+threads, sentences and questions as they are and adds 550 threads from
+22 briefs that name a calendar or a to-do list (each with names of its
+own, written with it and shown to the teacher; 506 kept), 300 threads
+from 12 briefs said to an entry made before, another one like it or a
+change to it (asked with nothing said before, as the app asks a saved or
+copied entry's first turn; 267 kept), 240 question threads from 8 briefs
+whose follow-ups plan another one like the entry found or change it
+(answered `{"act":"new"}` or `{"act":"change"}`; 202 kept), and 300
+find-a-time sentences from 10 briefs that name nothing to plan, left
+untitled. Every other thread keeps its answer and is shown names drawn
+from `containers.json` at export, never one that shares a word with its
+turns: of 300 first phrases asked again with drawn names, no answer
+named a calendar or a list. Counts are v5's:
 
 | File | What it holds |
 | --- | --- |
 | `names.json` | The made-up people and places the phrases may name. |
-| `threads.jsonl` | The practice threads as written, each with the brief it was written for (language, way of writing, what it exercises): 10,308. |
-| `labelled.jsonl` | The 9,507 threads answered (v3's 8,691 and the 816 its run left), each with the day it is said on and, for every turn, the teacher's three answers (`votes`), the one kept (`answer`) and how many of the three it stands for (`agreed`). 9,268 threads pass the rules (repeats, phrases close to a bench case and copies of a brief's example left out). |
+| `containers.json` | The made-up names of calendars and to-do lists (since v5), 40 of each in each language, which a thread without names of its own is shown at export. |
+| `threads.jsonl` | The practice threads as written, each with the brief it was written for (language, way of writing, what it exercises) and, since v5, the calendars and lists it names: 11,158. |
+| `labelled.jsonl` | The 10,280 threads answered (v4's 9,507 and v5's 773), each with the day it is said on and, for every turn, the teacher's three answers (`votes`), the one kept (`answer`) and how many of the three it stands for (`agreed`). 10,027 threads pass the rules (repeats, phrases close to a bench case and copies of a brief's example left out). |
 | `said.jsonl` | For every turn: how the words gave the day (by its number, as an amount of time, otherwise, or not at all), the start and the end (a clock time, an amount later or earlier, a length), since v3 the last day of several (by its number, as a count of days), the weekdays a repeat rules out, and whether they ask for no notification. |
-| `finder.jsonl` | Find a time's sentences as written, each with its brief: 2,166 (since v2, unchanged in v3). |
-| `finderLabelled.jsonl` | The 2,061 kept, with the day each is said on and the teacher's answer through the app's finder prompt (since v2, unchanged in v3). |
-| `askThreads.jsonl` | Ask your calendar's questions as written (since v4), each with its brief: 1,760 threads of a question and its follow-ups. |
-| `askLabelled.jsonl` | The 1,575 kept (since v4), with the day each is asked on and, for every question and follow-up, the teacher's three plans (`votes`), the one kept (`answer`) and how many of the three it stands for (`agreed`). |
-| `train.jsonl`, `valid.jsonl` | The chats the model was trained on (v4: 17,154) and checked on (910): the prompt the app sends, and the answer to learn. They come from 9,268 of the answered threads (239 are left out, a phrase of theirs being close to a bench case), 2,041 of the finder's sentences and the 1,575 question threads (2,025 questions with their follow-ups). |
-| `stats.json` | Counts: by language, first phrases and follow-ups, how days and times were said, the finder's sentences, since v3 the turns whose three answers were not all the same (v4: 3,364 of 13,999), and since v4 the questions. |
+| `finder.jsonl` | Find a time's sentences as written, each with its brief: 2,466 (since v2, unchanged in v3 and v4; v5 adds 300). |
+| `finderLabelled.jsonl` | The 2,349 kept, with the day each is said on and the teacher's answer through the app's finder prompt (since v2). |
+| `askThreads.jsonl` | Ask your calendar's questions as written (since v4), each with its brief: 2,000 threads of a question and its follow-ups. |
+| `askLabelled.jsonl` | The 1,777 kept (since v4), with the day each is asked on and, for every question and follow-up, the teacher's three plans (`votes`), the one kept (`answer`) and how many of the three it stands for (`agreed`). |
+| `train.jsonl`, `valid.jsonl` | The chats the model was trained on (v5: 19,002) and checked on (1,011): the prompt the app sends, and the answer to learn. They come from 10,027 of the answered threads (253 are left out, a phrase of theirs being close to a bench case), 2,329 of the finder's sentences and 1,774 question threads (2,449 questions with their follow-ups). |
+| `stats.json` | Counts: by language, first phrases and follow-ups, how days and times were said, the finder's sentences, since v3 the turns whose three answers were not all the same (v5: 3,645 of 15,236), since v4 the questions, and since v5 the rows by brief and by job, the prompts with a calendar or list line and the answers that name one. |
 
 The 816 threads v3's run left were not a random part. 780 of them are
 German threads of six kinds of edit to a draft (a time shifted, alerts,
@@ -162,8 +188,9 @@ a value, in this order: `kind` (`event` or `task`), `title`, `date`,
 `endDate` (since v3), `startTime`, `endTime` (24-hour `HH:MM`),
 `timeAssumed`, `location`, `repeat` (`freq`, `interval`, `byDay`,
 `except`, `count`, `untilDate`), `guests`, `invite`, `uninvite`, `notes`,
-`reminders` (minutes before the start). `{"nothingToSchedule":true}` when
-there is nothing to put in a calendar.
+`reminders` (minutes before the start), and since v5 `calendar` and
+`list`. `{"nothingToSchedule":true}` when there is nothing to put in a
+calendar.
 
 A day inside the listed two weeks is written out (`2026-11-13`). A day the
 model cannot look up there is written the way it was said, and the app
@@ -195,6 +222,25 @@ Draft: {"kind":"event","title":"Trip to Berlin","date":"2026-12-10","endDate":"2
 Said before: ["Trip to Berlin from December 10th to 15th"]
 Now: add a note: flight leaves at 7am
 ```
+
+Since v5 the prompt may list the person's calendars and to-do lists
+right after `Days:`, a line only where there are two names or more;
+without them it is v4's, byte for byte:
+
+```text
+Calendar entry as JSON.
+Days: Thu 2026-11-12 (today), Fri 2026-11-13, …, Wed 2026-11-25
+Calendars: ["Work","Family"]
+Lists: ["Reminders","Shopping"]
+Phrase: Dinner with Mia tomorrow at 7pm, put it in my Work calendar
+```
+
+The answer names one, `calendar` or `list`, only when the words of this
+turn say one, spelt as listed; the app takes it only when it is one of
+the names it showed. A list said in a first phrase makes the entry a
+to-do. A turn said to an entry made before (a saved one, or the copy of
+one a question found) is a later turn with nothing said before
+(`Said before: []`).
 
 Find a time (since v2):
 
@@ -232,12 +278,69 @@ The answer is a plan, each value copied from the words, in this order:
 `kind` (`event` or `task`), `when` (the days as said: "last month",
 "heuer"), or `from` and `to` for a span's ends, and `answer` (`latest`,
 `next`, `count` or `list`). `{"nothingToFind":true}` when the words ask
-the calendar nothing. The prompt shows no days: the app reads the days
+the calendar nothing. Since v5 a follow-up that asks for another one
+like the entry found, or for a change to it, is answered
+`{"act":"new"}` or `{"act":"change"}`, alone: the app opens a copy of
+the entry or the entry itself and hands the words to the draft job. The prompt shows no days: the app reads the days
 from the words with its own date reader, looks the calendar up among the
 person's, runs the plan over its search index and writes the answer
 itself, so no date or number is the model's (`packages/ai/src/tunedAsk.ts`).
 
 ## How well it does
+
+### v5
+
+On the benches as they grew with v5's jobs, both files read as of the
+same day (2026-11-25) with the app's code of v5's pull request
+(nikgraf/calendar#416, at `a41f1c24`):
+
+| | Cases | Turns | Unseen cases |
+| --- | --- | --- | --- |
+| v5, Q8_0 | 466 / 509 | 726 / 769 | 80 / 92 |
+| v5, every case shown calendars and lists | 466 / 509 | 725 / 769 | 81 / 92 |
+| v4, Q8_0 | 442 / 509 | 698 / 769 | 75 / 92 |
+
+The 73 new cases (a calendar or list said in words, another one like an
+entry or a change to it) are 63 for v5 and 32 for v4. On the 436 cases
+v4 was measured on, v5 reads 403 (v4 410): it reads 12 v4 missed and
+misses 19 v4 read, four of them by keeping the weekday said in the title
+("Flight Sunday"). Reports: `reports/v5/bench-20261206-a41f1c24.json`,
+with every case shown calendars and lists
+`reports/v5/bench-names-20261206-a41f1c24.json`, and for v4
+`reports/v5/bench-v4-20261206-a41f1c24.json`.
+
+Find a time:
+
+| | Without word rules | With them |
+| --- | --- | --- |
+| v5, Q8_0 | 124 / 140 | 131 / 140 |
+| v4, Q8_0 | 118 / 140 | 121 / 140 |
+
+v5 gives every one of the 140 sentences the title a person means, so a
+sentence that names nothing to plan stays untitled again. What it
+misses is the window: "the next two weeks" or "the next 14 days" ending
+on next week's Sunday, and weekdays a sentence leaves out ("any day but
+the weekend"). On the 124 sentences v4 was measured on, with word rules:
+116 (v4 111). Reports: `reports/v5/finder-bench-20261206-a41f1c24.json`
+and `reports/v5/finder-bench-v4-20261206-a41f1c24.json`.
+
+Ask your calendar:
+
+| | Questions |
+| --- | --- |
+| v5, Q8_0 | 106 / 111 |
+| v4, Q8_0 | 87 / 111 |
+
+The 25 new questions include follow-ups that plan another one like the
+entry found or change it, which v4 was never taught; on the 86 older
+ones both read 83. Reports: `reports/v5/ask-bench-20261206-a41f1c24.json`
+and `reports/v5/ask-bench-v4-20261206-a41f1c24.json`.
+
+On v5's 1,011 held-back examples it gives its teacher's answer for 605 of
+774 turns once said days and times are worked out (398 of 507 first
+phrases, 207 of 267 follow-ups; 476 of the 594 asked with calendars or
+lists in the prompt), for 98 of 117 find-a-time sentences and for 93 of
+120 questions.
 
 ### v4
 
@@ -382,11 +485,23 @@ model, and follow-ups are short and alike.
   says what to search for or look up.
 - It knows the two weeks of days it is shown; a date further out comes back
   as said and needs the app's arithmetic.
+- v5 writes a stretch of time said after the first phrase ("push it back
+  two weeks", "another one in a month") as a whole date it worked out
+  itself, and past the two weeks shown that date is wrong: the same day
+  for nearly every such phrase. A holiday said by its name there comes
+  back right about half the time. v4 had the months right there and the
+  weeks wrong. In a first phrase "in two weeks" is written as said, and a
+  day that is named ("next Friday", "January 15th") is right near or far.
+  Solunivo holds such an answer and asks for a date.
+- v5 keeps a weekday said with an entry in its title more often than v4
+  ("Flight Sunday").
+- It names a calendar or a list only from the names in the prompt.
 - An hour said without a part of the day ("at 7", "um halb sechs") is
   sometimes read twelve hours off, in v3 too: the teacher's own answers
   waver where both hours are plausible.
 - v4 gives a find-a-time sentence that names nothing to plan a title
-  from the window's words, where v3 left it out (above).
+  from the window's words, where v3 left it out (above); v5 leaves it
+  out again.
 - v3 was shown few German follow-ups that edit a draft (a time shifted,
   alerts, to-do or event, a new title, guests, repeats): about 150
   German threads against about 920 English ones; v4 was shown the rest.
