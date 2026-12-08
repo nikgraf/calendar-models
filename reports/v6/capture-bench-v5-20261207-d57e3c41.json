@@ -1,0 +1,2040 @@
+{
+  "cases": [
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "daysOfWeek": [
+          6
+        ],
+        "earliestTime": "16:00",
+        "latestTime": "24:00",
+        "title": "Hofflohmarkt & Glühwein"
+      },
+      "blind": false,
+      "id": "de-aushang-bis-24",
+      "lang": "de",
+      "ms": 533,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHofflohmarkt & Glühwein\nim Innenhof der Kulturgarage\nSa 12.12. · 16 bis 24 Uhr\nStandanmeldung bis Mi unter flohmarkt@example.com",
+      "tags": [
+        "poster",
+        "midnight"
+      ],
+      "text": "Hofflohmarkt & Glühwein\nim Innenhof der Kulturgarage\nSa 12.12. · 16 bis 24 Uhr\nStandanmeldung bis Mi unter flohmarkt@example.com"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-aushang-verein",
+      "lang": "de",
+      "ms": 187,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nFC LINDENHOF\nVereinsaushang\n\nWeihnachtsfeier\nFreitag 18.12. ab 19:00 im Vereinsheim\n\nDas Training am 18.12. entfällt!\n\nTrainingsbeginn 2027: Di 12.1., 18:00\nDer Vorstand",
+      "tags": [
+        "image",
+        "poster",
+        "several"
+      ],
+      "text": "FC LINDENHOF\nVereinsaushang\n\nWeihnachtsfeier\nFreitag 18.12. ab 19:00 im Vereinsheim\n\nDas Training am 18.12. entfällt!\n\nTrainingsbeginn 2027: Di 12.1., 18:00\nDer Vorstand"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-brief-elternabend",
+      "lang": "de",
+      "ms": 331,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nLiebe Eltern der 2a,\n\nfolgende Termine bitte vormerken:\n\n• Elternabend: Di, 12. Jänner, 19:00 Uhr, Klassenzimmer 2a\n• Semesterferien: 1.–6. Februar\n• Schikurs: 8.–12. Februar\n• Schulfotograf: Mi, 24. Februar\n\nMit freundlichen Grüßen\nAndrea Wagner",
+      "tags": [
+        "letter",
+        "several",
+        "span"
+      ],
+      "text": "Liebe Eltern der 2a,\n\nfolgende Termine bitte vormerken:\n\n• Elternabend: Di, 12. Jänner, 19:00 Uhr, Klassenzimmer 2a\n• Semesterferien: 1.–6. Februar\n• Schikurs: 8.–12. Februar\n• Schulfotograf: Mi, 24. Februar\n\nMit freundlichen Grüßen\nAndrea Wagner"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-buchung-flug",
+      "lang": "de",
+      "ms": 197,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nIhre Buchung – Flug nach Hamburg\nBuchungscode: K7M2QX\n\nHinflug: Do, 21.01.2027\nOS 171 Wien 07:05 – Hamburg 08:40\n\nRückflug: So, 24.01.2027\nOS 176 Hamburg 18:50 – Wien 20:25\n\nFreigepäck: 1 × 23 kg",
+      "tags": [
+        "booking",
+        "trip",
+        "several"
+      ],
+      "text": "Ihre Buchung – Flug nach Hamburg\nBuchungscode: K7M2QX\n\nHinflug: Do, 21.01.2027\nOS 171  Wien 07:05 – Hamburg 08:40\n\nRückflug: So, 24.01.2027\nOS 176  Hamburg 18:50 – Wien 20:25\n\nFreigepäck: 1 × 23 kg"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-07",
+        "windowEndDate": "2026-12-13",
+        "title": "Buchungsbestätigung"
+      },
+      "blind": false,
+      "id": "de-buchung-hotel",
+      "lang": "de",
+      "ms": 637,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nBuchungsbestätigung\n\nGasthof Post ****\nAnreise: Sonntag, 27.12.2026 ab 15 Uhr\nAbreise: Samstag, 2.1.2027 bis 10 Uhr\n2 Erwachsene, 1 Kind · Halbpension\nDorfplatz 1, 5753 Saalbach\n\nStornierung bis 13.12. kostenlos.",
+      "tags": [
+        "booking",
+        "span",
+        "year"
+      ],
+      "text": "Buchungsbestätigung\n\nGasthof Post ****\nAnreise: Sonntag, 27.12.2026 ab 15 Uhr\nAbreise: Samstag, 2.1.2027 bis 10 Uhr\n2 Erwachsene, 1 Kind · Halbpension\nDorfplatz 1, 5753 Saalbach\n\nStornierung bis 13.12. kostenlos."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-08",
+        "windowEndDate": "2026-12-08",
+        "title": "Animationsfilm"
+      },
+      "blind": false,
+      "id": "de-chat-kino",
+      "lang": "de",
+      "ms": 542,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nGehma morgen ins Kino? 🎬\nJa gern! Welcher Film?\nDer neue Animationsfilm, 20:15 im Votiv Kino\nPasst, bis morgen!",
+      "tags": [
+        "chat",
+        "relative"
+      ],
+      "text": "Gehma morgen ins Kino? 🎬\nJa gern! Welcher Film?\nDer neue Animationsfilm, 20:15 im Votiv Kino\nPasst, bis morgen!"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-04",
+        "windowEndDate": "2026-12-03",
+        "title": "Kärnten bei den Großeltern"
+      },
+      "blind": false,
+      "id": "de-chat-urlaub",
+      "lang": "de",
+      "ms": 719,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nWir sind vom 23.12. bis 3.1. in Kärnten bei den Großeltern, also erst ab 4.1. wieder erreichbar. Schöne Feiertage euch! 🎄",
+      "tags": [
+        "chat",
+        "span"
+      ],
+      "text": "Wir sind vom 23.12. bis 3.1. in Kärnten bei den Großeltern, also erst ab 4.1. wieder erreichbar. Schöne Feiertage euch! 🎄"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "de-einladung-teams",
+      "lang": "de",
+      "ms": 194,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nEinladung: Budgetplanung 2027\nWann: Donnerstag, 17. Dezember 2026 10:00–11:30 (UTC+01:00) Amsterdam, Berlin, Bern, Rom, Stockholm, Wien\nWo: Microsoft Teams-Besprechung\n\nJetzt an der Besprechung teilnehmen\nBesprechungs-ID: 312 445 889 12\nKennung: Xy7pQ2",
+      "tags": [
+        "mail",
+        "link"
+      ],
+      "text": "Einladung: Budgetplanung 2027\nWann: Donnerstag, 17. Dezember 2026 10:00–11:30 (UTC+01:00) Amsterdam, Berlin, Bern, Rom, Stockholm, Wien\nWo: Microsoft Teams-Besprechung\n\nJetzt an der Besprechung teilnehmen\nBesprechungs-ID: 312 445 889 12\nKennung: Xy7pQ2"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "kind": "event",
+        "title": "Yoga für Anfänger*innen",
+        "date": "01-14",
+        "startTime": "18:30",
+        "endTime": "19:45",
+        "location": "Studio Atem, Westbahnstraße 7",
+        "invite": [
+          "yoga@example.com"
+        ]
+      },
+      "blind": false,
+      "id": "de-kurs-termine",
+      "lang": "de",
+      "ms": 902,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nYoga für Anfänger*innen\nTermine: 14.1., 21.1. und 28.1., jeweils 18:30–19:45\nOrt: Studio Atem, Westbahnstraße 7\nAnmeldung unter yoga@example.com",
+      "tags": [
+        "several",
+        "poster"
+      ],
+      "text": "Yoga für Anfänger*innen\nTermine: 14.1., 21.1. und 28.1., jeweils 18:30–19:45\nOrt: Studio Atem, Westbahnstraße 7\nAnmeldung unter yoga@example.com"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-mail-abgabe",
+      "lang": "de",
+      "ms": 177,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nLiebe Studierende,\n\ndie Seminararbeit ist bis spätestens 29. Jänner über Moodle abzugeben. Die Präsentationen finden am 3. und 4. Februar jeweils ab 9 Uhr im HS 2 statt.\n\nBeste Grüße\nProf. Hofer",
+      "tags": [
+        "mail",
+        "deadline",
+        "several"
+      ],
+      "text": "Liebe Studierende,\n\ndie Seminararbeit ist bis spätestens 29. Jänner über Moodle abzugeben. Die Präsentationen finden am 3. und 4. Februar jeweils ab 9 Uhr im HS 2 statt.\n\nBeste Grüße\nProf. Hofer"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-mail-adventmarkt",
+      "lang": "de",
+      "ms": 152,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nLiebe Nachbarinnen und Nachbarn,\n\nunser Adventmarkt im Hof findet heuer am Samstag, 12. und Sonntag, 13. Dezember statt, jeweils von 14 bis 20 Uhr. Wer einen Stand möchte, meldet sich bitte bei Familie Yilmaz, Stiege 2.\n\nHerzliche Grüße\nDie Hausgemeinschaft",
+      "tags": [
+        "mail",
+        "span"
+      ],
+      "text": "Liebe Nachbarinnen und Nachbarn,\n\nunser Adventmarkt im Hof findet heuer am Samstag, 12. und Sonntag, 13. Dezember statt, jeweils von 14 bis 20 Uhr. Wer einen Stand möchte, meldet sich bitte bei Familie Yilmaz, Stiege 2.\n\nHerzliche Grüße\nDie Hausgemeinschaft"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-mail-besichtigung-lang",
+      "lang": "de",
+      "ms": 197,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nSehr geehrter Herr Novak,\n\nvielen Dank für Ihre Anfrage. Gerne bestätige ich den Besichtigungstermin für die Wohnung in der Margaretenstraße 112/8 am Freitag, 11. Dezember 2026 um 16:30 Uhr. Treffpunkt ist vor dem Hauseingang.\n\nMit freundlichen Grüßen\nMag. Eva Steiner\nImmobilien Steiner GmbH\nTel. +43 1 987 65 43 · www.example.com\n\nDiese E-Mail enthält vertrauliche und/oder rechtlich geschützte Informationen. Wenn Sie nicht der richtige Adressat sind oder diese E-Mail irrtümlich erhalten haben, informieren Sie bitte sofort den Absender und vernichten Sie diese E-Mail. Das unerlaubte Kopieren sowie die unbefugte Weitergabe dieser E-Mail sind nicht gestattet. Immobilien Steiner GmbH, Firmenbuchnummer FN 654321b, Handelsgericht Wien, UID ATU12345678. Informationen zum Datenschutz finden Sie unter https://example.com/datenschutz?utm_source=signature&utm_med…",
+      "tags": [
+        "mail",
+        "reply",
+        "long"
+      ],
+      "text": "Sehr geehrter Herr Novak,\n\nvielen Dank für Ihre Anfrage. Gerne bestätige ich den Besichtigungstermin für die Wohnung in der Margaretenstraße 112/8 am Freitag, 11. Dezember 2026 um 16:30 Uhr. Treffpunkt ist vor dem Hauseingang.\n\nMit freundlichen Grüßen\nMag. Eva Steiner\nImmobilien Steiner GmbH\nTel. +43 1 987 65 43 · www.example.com\n\nDiese E-Mail enthält vertrauliche und/oder rechtlich geschützte Informationen. Wenn Sie nicht der richtige Adressat sind oder diese E-Mail irrtümlich erhalten haben, informieren Sie bitte sofort den Absender und vernichten Sie diese E-Mail. Das unerlaubte Kopieren sowie die unbefugte Weitergabe dieser E-Mail sind nicht gestattet. Immobilien Steiner GmbH, Firmenbuchnummer FN 654321b, Handelsgericht Wien, UID ATU12345678. Informationen zum Datenschutz finden Sie unter https://example.com/datenschutz?utm_source=signature&utm_medium=email&utm_campaign=footer2026\n\nAm 4.12.2026 um 11:03 schrieb Martin Novak <martin.novak@example.com>:\n> Sehr geehrte Frau Steiner,\n> ich interessiere mich für die Wohnung in der Margaretenstraße. Wäre ein Termin am Donnerstag, 10.12. möglich?\n> Mit besten Grüßen\n> Martin Novak"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "kind": "event",
+        "title": "Mein 40er",
+        "date": "12-19",
+        "startTime": "18:00",
+        "location": "Gasthaus Zum Goldenen Hirschen, Hauptplatz 3, Mödling"
+      },
+      "blind": false,
+      "id": "de-mail-geburtstag",
+      "lang": "de",
+      "ms": 843,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHallo ihr Lieben,\n\nich feiere meinen 40er am Samstag, 19. Dezember ab 18 Uhr im Gasthaus Zum Goldenen Hirschen, Hauptplatz 3 in Mödling.\n\nIch freu mich auf euch!\nLiebe Grüße\nKathi",
+      "tags": [
+        "mail"
+      ],
+      "text": "Hallo ihr Lieben,\n\nich feiere meinen 40er am Samstag, 19. Dezember ab 18 Uhr im Gasthaus Zum Goldenen Hirschen, Hauptplatz 3 in Mödling.\n\nIch freu mich auf euch!\nLiebe Grüße\nKathi"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-mail-stammtisch",
+      "lang": "de",
+      "ms": 190,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nDanke nochmal fürs Kommen zum Stammtisch letzten Mittwoch! Der nächste ist am 13. Jänner, wieder ab 19 Uhr im Café Anzengruber.\n\nLG, Bernd",
+      "tags": [
+        "mail",
+        "past"
+      ],
+      "text": "Danke nochmal fürs Kommen zum Stammtisch letzten Mittwoch! Der nächste ist am 13. Jänner, wieder ab 19 Uhr im Café Anzengruber.\n\nLG, Bernd"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-09",
+        "windowEndDate": "2026-12-09",
+        "earliestTime": "14:00",
+        "title": "Feedbackgespräch"
+      },
+      "blind": false,
+      "id": "de-mail-uebermorgen",
+      "lang": "de",
+      "ms": 796,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHi Lisa,\n\nkönnen wir das Feedbackgespräch auf übermorgen um 14 Uhr legen? Der Raum Donau ist frei.\n\nDanke dir!\nMarkus",
+      "tags": [
+        "mail",
+        "relative"
+      ],
+      "text": "Hi Lisa,\n\nkönnen wir das Feedbackgespräch auf übermorgen um 14 Uhr legen? Der Raum Donau ist frei.\n\nDanke dir!\nMarkus"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-mail-verschoben",
+      "lang": "de",
+      "ms": 198,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHallo zusammen,\n\nder Teamworkshop muss leider verschoben werden: statt Donnerstag, 10.12. findet er jetzt am Dienstag, 15.12. statt, wieder von 9 bis 12 Uhr im Seminarraum 3.\n\nDanke fürs Verständnis!\nJonas",
+      "tags": [
+        "mail",
+        "moved"
+      ],
+      "text": "Hallo zusammen,\n\nder Teamworkshop muss leider verschoben werden: statt Donnerstag, 10.12. findet er jetzt am Dienstag, 15.12. statt, wieder von 9 bis 12 Uhr im Seminarraum 3.\n\nDanke fürs Verständnis!\nJonas"
+    },
+    {
+      "events": [],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-none-bestellung",
+      "lang": "de",
+      "ms": 162,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nVielen Dank für Ihre Bestellung vom 4. Dezember 2026!\nBestellnummer: 302-7781\n\n1 × Wollschal, dunkelgrün € 39,90\n\nVoraussichtliche Lieferung: 9.–10. Dezember\nSie erhalten eine E-Mail, sobald Ihr Paket versandt wurde.",
+      "tags": [
+        "none",
+        "booking"
+      ],
+      "text": "Vielen Dank für Ihre Bestellung vom 4. Dezember 2026!\nBestellnummer: 302-7781\n\n1 × Wollschal, dunkelgrün   € 39,90\n\nVoraussichtliche Lieferung: 9.–10. Dezember\nSie erhalten eine E-Mail, sobald Ihr Paket versandt wurde."
+    },
+    {
+      "events": [],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-none-oeffnungszeiten",
+      "lang": "de",
+      "ms": 264,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nÖffnungszeiten über die Feiertage\n24.12. 8–12 Uhr\n25./26.12. geschlossen\n31.12. 8–14 Uhr\n1.1. geschlossen\nWir wünschen frohe Weihnachten!\nIhre Apotheke zum Löwen",
+      "tags": [
+        "none",
+        "poster",
+        "image"
+      ],
+      "text": "Öffnungszeiten über die Feiertage\n24.12. 8–12 Uhr\n25./26.12. geschlossen\n31.12. 8–14 Uhr\n1.1. geschlossen\nWir wünschen frohe Weihnachten!\nIhre Apotheke zum Löwen"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "title": "WIENER SÄNGERKNABEN"
+      },
+      "blind": false,
+      "id": "de-plakat-konzert",
+      "lang": "de",
+      "ms": 259,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nWIENER SÄNGERKNABEN\nWEIHNACHTSKONZERT\nSO 20. DEZ\nBEGINN 16:00 UHR\nEINLASS 15:30\nMUTH – KONZERTSAAL DER\nWIENER SÄNGERKNABEN\nAM AUGARTEN 1\nKARTEN AB € 29",
+      "tags": [
+        "image",
+        "poster",
+        "doors"
+      ],
+      "text": "WIENER SÄNGERKNABEN\nWEIHNACHTSKONZERT\nSO 20. DEZ\nBEGINN 16:00 UHR\nEINLASS 15:30\nMUTH – KONZERTSAAL DER\nWIENER SÄNGERKNABEN\nAM AUGARTEN 1\nKARTEN AB € 29"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "title": "KULTURSOMMER IM ARKADENHOF"
+      },
+      "blind": false,
+      "id": "de-plakat-kultursommer",
+      "lang": "de",
+      "ms": 327,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2027-06-14 (today), Tue 2027-06-15, Wed 2027-06-16, Thu 2027-06-17, Fri 2027-06-18, Sat 2027-06-19, Sun 2027-06-20, Mon 2027-06-21, Tue 2027-06-22, Wed 2027-06-23, Thu 2027-06-24, Fri 2027-06-25, Sat 2027-06-26, Sun 2027-06-27\nText:\nKULTURSOMMER IM ARKADENHOF\nDI 6.7. LESUNG: MARTA LINDNER 19:30\nMI 7.7. JAZZ IM HOF 20:00\nFR 9.7. KABARETT: PAUL BRENNER 20:00\nEINTRITT FREI\nARKADENHOF RATHAUS",
+      "tags": [
+        "image",
+        "poster",
+        "several"
+      ],
+      "text": "KULTURSOMMER IM ARKADENHOF\nDI 6.7. LESUNG: MARTA LINDNER 19:30\nMI 7.7. JAZZ IM HOF 20:00\nFR 9.7. KABARETT: PAUL BRENNER 20:00\nEINTRITT FREI\nARKADENHOF RATHAUS"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "amount": "89",
+        "date": "12-20",
+        "title": "Rechnung Nr. 4471"
+      },
+      "blind": false,
+      "id": "de-rechnung",
+      "lang": "de",
+      "ms": 409,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nRechnung Nr. 4471\nDatum: 3.12.2026\n\nFür die Reparatur Ihres Fahrrads berechnen wir € 89,–.\nBitte überweisen Sie den Betrag bis 20.12.2026 auf das unten angeführte Konto.\n\nRadwerkstatt Speiche · IBAN AT98 7654 3210 9876 5432",
+      "tags": [
+        "deadline"
+      ],
+      "text": "Rechnung Nr. 4471\nDatum: 3.12.2026\n\nFür die Reparatur Ihres Fahrrads berechnen wir € 89,–.\nBitte überweisen Sie den Betrag bis 20.12.2026 auf das unten angeführte Konto.\n\nRadwerkstatt Speiche · IBAN AT98 7654 3210 9876 5432"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-save-the-date-hochzeit",
+      "lang": "de",
+      "ms": 249,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nSave the Date 💍\nWir heiraten!\n14. August 2027 · Schloss Hof\nEinladung folgt.\nLena & Malik",
+      "tags": [
+        "year"
+      ],
+      "text": "Save the Date 💍\nWir heiraten!\n14. August 2027 · Schloss Hof\nEinladung folgt.\nLena & Malik"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-13",
+        "windowEndDate": "2026-12-13",
+        "daysOfWeek": [
+          7
+        ],
+        "earliestTime": "12:00",
+        "latestTime": "12:00",
+        "title": "Mittagessen"
+      },
+      "blind": false,
+      "id": "de-screenshot-whatsapp",
+      "lang": "de",
+      "ms": 827,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\n10:24\nMama\nonline\nKommt ihr am Sonntag zum Mittagessen? Um 12 bei uns\n10:31\nJa, gerne! Wir bringen Nachtisch mit 🍰\n10:32 ✓✓",
+      "tags": [
+        "image",
+        "chat",
+        "relative"
+      ],
+      "text": "10:24\nMama\nonline\nKommt ihr am Sonntag zum Mittagessen? Um 12 bei uns\n10:31\nJa, gerne! Wir bringen Nachtisch mit 🍰\n10:32 ✓✓"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "title": "SILVESTER IM FLEX"
+      },
+      "blind": false,
+      "id": "de-silvester",
+      "lang": "de",
+      "ms": 290,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nSILVESTER IM FLEX\n31.12. · 22 BIS 4 UHR\nDJS: NOVA, KAI ROTH, LUMEN\nVVK € 25 · AK € 30",
+      "tags": [
+        "poster",
+        "midnight"
+      ],
+      "text": "SILVESTER IM FLEX\n31.12. · 22 BIS 4 UHR\nDJS: NOVA, KAI ROTH, LUMEN\nVVK € 25 · AK € 30"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "kind": "event",
+        "title": "ÖBB Ticket",
+        "date": "12-18",
+        "endDate": "2026-12-20",
+        "location": "Wien Hbf → Graz Hbf"
+      },
+      "blind": false,
+      "id": "de-ticket-zug",
+      "lang": "de",
+      "ms": 690,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nÖBB Ticket\nVerbindung: Wien Hbf → Graz Hbf\n\nHinfahrt: Fr, 18.12.2026\nab 14:25 Wien Hbf Bahnsteig 9\nan 17:02 Graz Hbf\nRJ 655, Wagen 23, Platz 64\n\nRückfahrt: So, 20.12.2026\nab 16:58 Graz Hbf\nan 19:35 Wien Hbf\nRJ 658, Wagen 27, Platz 12",
+      "tags": [
+        "booking",
+        "trip",
+        "several"
+      ],
+      "text": "ÖBB Ticket\nVerbindung: Wien Hbf → Graz Hbf\n\nHinfahrt: Fr, 18.12.2026\nab 14:25 Wien Hbf Bahnsteig 9\nan 17:02 Graz Hbf\nRJ 655, Wagen 23, Platz 64\n\nRückfahrt: So, 20.12.2026\nab 16:58 Graz Hbf\nan 19:35 Wien Hbf\nRJ 658, Wagen 27, Platz 12"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-zahnarzt",
+      "lang": "de",
+      "ms": 187,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nTerminerinnerung\n\nSehr geehrte Frau Berger,\nwir erinnern Sie an Ihren Termin am Mittwoch, 16.12.2026 um 07:45 Uhr in unserer Ordination.\n\nZahnarztpraxis Dr. Leitner\nNeubaugasse 21, 1070 Wien\n\nBitte bringen Sie Ihre e-card mit.",
+      "tags": [
+        "booking"
+      ],
+      "text": "Terminerinnerung\n\nSehr geehrte Frau Berger,\nwir erinnern Sie an Ihren Termin am Mittwoch, 16.12.2026 um 07:45 Uhr in unserer Ordination.\n\nZahnarztpraxis Dr. Leitner\nNeubaugasse 21, 1070 Wien\n\nBitte bringen Sie Ihre e-card mit."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "durationMinutes": 10,
+        "title": "Appointment reminder"
+      },
+      "blind": false,
+      "id": "en-booking-doctor",
+      "lang": "en",
+      "ms": 333,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nAppointment reminder\n\nDr. Sarah Klein, Dermatology\nMonday, 14 December 2026 at 8:15 AM\n\nPlease arrive 10 minutes early and bring your insurance card.\nTo cancel, call +43 1 555 0199 at least 24 hours in advance.",
+      "tags": [
+        "booking"
+      ],
+      "text": "Appointment reminder\n\nDr. Sarah Klein, Dermatology\nMonday, 14 December 2026 at 8:15 AM\n\nPlease arrive 10 minutes early and bring your insurance card.\nTo cancel, call +43 1 555 0199 at least 24 hours in advance."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "durationMinutes": 30
+      },
+      "blind": false,
+      "id": "en-booking-flight",
+      "lang": "en",
+      "ms": 177,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nYour trip to Berlin\nBooking reference: QX7P2L\n\nOutbound: Thu 17 Dec 2026\nOS 211 Vienna (VIE) 07:10 → Berlin (BER) 08:25\n\nReturn: Sun 20 Dec 2026\nOS 218 Berlin (BER) 19:05 → Vienna (VIE) 20:20\n\nBaggage: 1 × 23 kg\nOnline check-in opens 30 hours before departure.",
+      "tags": [
+        "booking",
+        "trip",
+        "several"
+      ],
+      "text": "Your trip to Berlin\nBooking reference: QX7P2L\n\nOutbound: Thu 17 Dec 2026\nOS 211  Vienna (VIE) 07:10 → Berlin (BER) 08:25\n\nReturn: Sun 20 Dec 2026\nOS 218  Berlin (BER) 19:05 → Vienna (VIE) 20:20\n\nBaggage: 1 × 23 kg\nOnline check-in opens 30 hours before departure."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-booking-hotel",
+      "lang": "en",
+      "ms": 182,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nYour booking is confirmed!\n\nHotel Alpenrose\nCheck-in: Friday, 22 January 2027 (from 15:00)\nCheck-out: Sunday, 24 January 2027 (until 11:00)\nGuests: 2 adults\nBooking number: 4821-3977\nAddress: Dorfstraße 12, 6370 Kitzbühel, Austria\n\nFree cancellation until 15 January 2027.\nManage your booking: https://example.com/b/4821-3977?ref=mail",
+      "tags": [
+        "booking",
+        "span"
+      ],
+      "text": "Your booking is confirmed!\n\nHotel Alpenrose\nCheck-in: Friday, 22 January 2027 (from 15:00)\nCheck-out: Sunday, 24 January 2027 (until 11:00)\nGuests: 2 adults\nBooking number: 4821-3977\nAddress: Dorfstraße 12, 6370 Kitzbühel, Austria\n\nFree cancellation until 15 January 2027.\nManage your booking: https://example.com/b/4821-3977?ref=mail"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "durationMinutes": 15,
+        "title": "Your table is booked"
+      },
+      "blind": false,
+      "id": "en-booking-restaurant",
+      "lang": "en",
+      "ms": 269,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nYour table is booked\n\nRestaurant Mraz & Sohn\nFriday 18 December 2026, 19:00\n4 people\nWallensteinstraße 59, 1200 Wien\n\nWe hold your table for 15 minutes.",
+      "tags": [
+        "booking"
+      ],
+      "text": "Your table is booked\n\nRestaurant Mraz & Sohn\nFriday 18 December 2026, 19:00\n4 people\nWallensteinstraße 59, 1200 Wien\n\nWe hold your table for 15 minutes."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "durationMinutes": 120,
+        "title": "Wien Hbf → Salzburg Hbf"
+      },
+      "blind": false,
+      "id": "en-booking-train",
+      "lang": "en",
+      "ms": 300,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nYour ticket\nWien Hbf → Salzburg Hbf\nSat, 12.12.2026\n\nDep. 08:08 Wien Hbf, platform 8\nArr. 10:30 Salzburg Hbf\nRJX 562 · car 24 · seat 51\nPassenger: J. Mayer\nPrice: € 34.90",
+      "tags": [
+        "booking",
+        "trip"
+      ],
+      "text": "Your ticket\nWien Hbf → Salzburg Hbf\nSat, 12.12.2026\n\nDep. 08:08  Wien Hbf, platform 8\nArr. 10:30  Salzburg Hbf\nRJX 562 · car 24 · seat 51\nPassenger: J. Mayer\nPrice: € 34.90"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-07",
+        "windowEndDate": "2026-12-13",
+        "daysOfWeek": [
+          2,
+          3
+        ],
+        "earliestTime": "18:30",
+        "title": "climbing"
+      },
+      "blind": false,
+      "id": "en-chat-climbing",
+      "lang": "en",
+      "ms": 824,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHey! Are we still on for climbing this week?\nI could do Tuesday after 6 or Wednesday morning\nTuesday works! 18:30 at Boulderbar Hannovergasse?\nPerfect 👍 see you there",
+      "tags": [
+        "chat",
+        "relative"
+      ],
+      "text": "Hey! Are we still on for climbing this week?\nI could do Tuesday after 6 or Wednesday morning\nTuesday works! 18:30 at Boulderbar Hannovergasse?\nPerfect 👍 see you there"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "durationMinutes": 120,
+        "daysOfWeek": [
+          3,
+          5,
+          7
+        ],
+        "earliestTime": "18:00",
+        "latestTime": "20:30",
+        "title": "Beginner pottery course"
+      },
+      "blind": false,
+      "id": "en-course-dates",
+      "lang": "en",
+      "ms": 772,
+      "prompt": "Events from a text as JSON.\nDays: Wed 2027-01-20 (today), Thu 2027-01-21, Fri 2027-01-22, Sat 2027-01-23, Sun 2027-01-24, Mon 2027-01-25, Tue 2027-01-26, Wed 2027-01-27, Thu 2027-01-28, Fri 2027-01-29, Sat 2027-01-30, Sun 2027-01-31, Mon 2027-02-01, Tue 2027-02-02\nText:\nBeginner pottery course — spring\n\nThree evenings: Monday 8 March, Monday 15 March and Monday 22 March, 18:00–20:30\nStudio Lehm, Kirchengasse 3\n\nPlease bring an apron. Max. 8 people.",
+      "tags": [
+        "several",
+        "poster"
+      ],
+      "text": "Beginner pottery course — spring\n\nThree evenings: Monday 8 March, Monday 15 March and Monday 22 March, 18:00–20:30\nStudio Lehm, Kirchengasse 3\n\nPlease bring an apron. Max. 8 people."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-invoice-due",
+      "lang": "en",
+      "ms": 187,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nINVOICE #2026-118\nDate: 7 December 2026\nAmount due: €240.00\n\nPlease pay by 21 December 2026.\nIBAN: AT12 3456 7890 1234 5678\nBIC: EXAMATWW\n\nThank you for your business!",
+      "tags": [
+        "deadline"
+      ],
+      "text": "INVOICE #2026-118\nDate: 7 December 2026\nAmount due: €240.00\n\nPlease pay by 21 December 2026.\nIBAN: AT12 3456 7890 1234 5678\nBIC: EXAMATWW\n\nThank you for your business!"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-letter-school",
+      "lang": "en",
+      "ms": 177,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nDear parents,\n\nplease note the following dates for the spring term:\n\n– Parents' evening: Tuesday 19 January, 18:00–20:00, school hall\n– Ski week: 1–5 February\n– Photo day: Thursday 18 February\n– Easter holidays: 29 March – 9 April\n\nKind regards,\nMs Huber, Class 3b",
+      "tags": [
+        "letter",
+        "several",
+        "span"
+      ],
+      "text": "Dear parents,\n\nplease note the following dates for the spring term:\n\n– Parents' evening: Tuesday 19 January, 18:00–20:00, school hall\n– Ski week: 1–5 February\n– Photo day: Thursday 18 February\n– Easter holidays: 29 March – 9 April\n\nKind regards,\nMs Huber, Class 3b"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "kind": "task",
+        "title": "Abstract submission for the Urban Data Summit",
+        "date": "01-15"
+      },
+      "blind": false,
+      "id": "en-mail-deadline-summit",
+      "lang": "en",
+      "ms": 378,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nDear colleagues,\n\na quick reminder that abstract submission for the Urban Data Summit closes on 15 January. The summit itself takes place 22–24 April in Rotterdam.\n\nBest regards,\nThe programme committee",
+      "tags": [
+        "mail",
+        "deadline",
+        "span"
+      ],
+      "text": "Dear colleagues,\n\na quick reminder that abstract submission for the Urban Data Summit closes on 15 January. The summit itself takes place 22–24 April in Rotterdam.\n\nBest regards,\nThe programme committee"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "event": "Dinner",
+        "date": "11",
+        "startTime": "19:30",
+        "location": "Lindengasse 14, 3rd floor"
+      },
+      "blind": false,
+      "id": "en-mail-dinner-invite",
+      "lang": "en",
+      "ms": 526,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHi Sam,\n\nwe're finally having a few people over for dinner on Friday the 11th, around 7:30. Our new place is Lindengasse 14, 3rd floor (ring at Okafor).\n\nBring nothing but yourself!\n\nCheers,\nLea",
+      "tags": [
+        "mail"
+      ],
+      "text": "Hi Sam,\n\nwe're finally having a few people over for dinner on Friday the 11th, around 7:30. Our new place is Lindengasse 14, 3rd floor (ring at Okafor).\n\nBring nothing but yourself!\n\nCheers,\nLea"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2027-01-04",
+        "windowEndDate": "2027-01-04",
+        "daysOfWeek": [
+          1
+        ],
+        "earliestTime": "16:00",
+        "latestTime": "16:00",
+        "title": "Follow up"
+      },
+      "blind": false,
+      "id": "en-mail-follow-up",
+      "lang": "en",
+      "ms": 930,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nGreat talking today, Jun. Let's follow up in two weeks — I'll send an invite for Monday the 21st at 4pm.\n\nBest,\nIngrid",
+      "tags": [
+        "mail",
+        "relative"
+      ],
+      "text": "Great talking today, Jun. Let's follow up in two weeks — I'll send an invite for Monday the 21st at 4pm.\n\nBest,\nIngrid"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-mail-meeting-link",
+      "lang": "en",
+      "ms": 180,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nInvitation: Q1 roadmap sync @ Wed 16 Dec 2026 3pm – 3:45pm (CET)\n\nJoin with Google Meet: https://meet.example.com/abc-defg-hij\nJoin by phone: +1 555 0100, PIN 123 456\n\nOrganizer: dana@example.com\nGuests: dana@example.com, li@example.com, sam@example.com\n\nReply for sam@example.com: Yes / Maybe / No",
+      "tags": [
+        "mail",
+        "link"
+      ],
+      "text": "Invitation: Q1 roadmap sync @ Wed 16 Dec 2026 3pm – 3:45pm (CET)\n\nJoin with Google Meet: https://meet.example.com/abc-defg-hij\nJoin by phone: +1 555 0100, PIN 123 456\n\nOrganizer: dana@example.com\nGuests: dana@example.com, li@example.com, sam@example.com\n\nReply for sam@example.com: Yes / Maybe / No"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-mail-moved",
+      "lang": "en",
+      "ms": 119,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nSubject: Re: Design review\n\nHi team,\n\nsmall change: the design review moves from Wednesday 9 Dec to Thursday 10 Dec, same time (14:00–15:00), room Orion.\n\nSorry for the shuffle!\nPriya",
+      "tags": [
+        "mail",
+        "moved"
+      ],
+      "text": "Subject: Re: Design review\n\nHi team,\n\nsmall change: the design review moves from Wednesday 9 Dec to Thursday 10 Dec, same time (14:00–15:00), room Orion.\n\nSorry for the shuffle!\nPriya"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-mail-past-and-next",
+      "lang": "en",
+      "ms": 178,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHi everyone,\n\nthanks again for coming to the workshop last Thursday (3 Dec)! As promised, here are the slides.\n\nOur next session is on Tuesday 12 January, same place (Impact Hub, Lindengasse 56), 17:00–19:00.\n\nSee you then,\nNoor",
+      "tags": [
+        "mail",
+        "past"
+      ],
+      "text": "Hi everyone,\n\nthanks again for coming to the workshop last Thursday (3 Dec)! As promised, here are the slides.\n\nOur next session is on Tuesday 12 January, same place (Impact Hub, Lindengasse 56), 17:00–19:00.\n\nSee you then,\nNoor"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToSchedule": true
+      },
+      "blind": false,
+      "id": "en-mail-reply-footer",
+      "lang": "en",
+      "ms": 248,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHi Tom,\n\nThursday works for me — let's meet at 10:00 at our office, Mariahilfer Straße 47, 2nd floor. I'll book the small meeting room.\n\nBest,\nMaria Lindqvist\nSenior Project Manager\nNorthwind Logistics GmbH\n+43 1 234 5678 | www.example.com\n\nThis e-mail and any attachments are confidential and intended solely for the use of the individual or entity to whom they are addressed. If you have received this e-mail in error, please notify the sender immediately and delete it from your system. Any unauthorised copying, disclosure or distribution of the material in this e-mail is strictly forbidden. Northwind Logistics GmbH, registered office: Vienna, commercial register FN 123456a, Commercial Court of Vienna. Please consider the environment before printing this e-mail.",
+      "tags": [
+        "mail",
+        "reply",
+        "long",
+        "relative"
+      ],
+      "text": "Hi Tom,\n\nThursday works for me — let's meet at 10:00 at our office, Mariahilfer Straße 47, 2nd floor. I'll book the small meeting room.\n\nBest,\nMaria Lindqvist\nSenior Project Manager\nNorthwind Logistics GmbH\n+43 1 234 5678 | www.example.com\n\nThis e-mail and any attachments are confidential and intended solely for the use of the individual or entity to whom they are addressed. If you have received this e-mail in error, please notify the sender immediately and delete it from your system. Any unauthorised copying, disclosure or distribution of the material in this e-mail is strictly forbidden. Northwind Logistics GmbH, registered office: Vienna, commercial register FN 123456a, Commercial Court of Vienna. Please consider the environment before printing this e-mail.\n\nOn Mon, 7 Dec 2026 at 09:12, Tom Berger <tom@example.com> wrote:\n> Hi Maria,\n> could we meet this week to go through the offer? Tuesday or Thursday morning would suit me.\n> Thanks, Tom"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-mail-us-dates",
+      "lang": "en",
+      "ms": 178,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nHi folks,\n\nthe next JavaScript meetup is on Thursday, January 14 at 6:30 PM at WeWork, 1 Main Street. Pizza is on us. The one after that is planned for February 11, same time and place.\n\nHappy holidays!",
+      "tags": [
+        "mail"
+      ],
+      "text": "Hi folks,\n\nthe next JavaScript meetup is on Thursday, January 14 at 6:30 PM at WeWork, 1 Main Street. Pizza is on us. The one after that is planned for February 11, same time and place.\n\nHappy holidays!"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-mail-year6-newsletter",
+      "lang": "en",
+      "ms": 269,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2027-10-04 (today), Tue 2027-10-05, Wed 2027-10-06, Thu 2027-10-07, Fri 2027-10-08, Sat 2027-10-09, Sun 2027-10-10, Mon 2027-10-11, Tue 2027-10-12, Wed 2027-10-13, Thu 2027-10-14, Fri 2027-10-15, Sat 2027-10-16, Sun 2027-10-17\nText:\nHollins Park Primary School\nYear 6 Newsletter – Autumn 1, Week 5\n\nDear Year 6 parents and carers,\n\nWhat a busy start to the year it has been! The children have settled brilliantly into their final year with us, and we have been so proud of the maturity they have shown in their new roles as playground buddies, librarians and eco-monitors. Thank you for all the support you give at home, especially with reading: our class reading tracker shows that 27 of 30 children have read at least four times a week since September.\n\nLooking back\nOn 24 September our harvest assembly collected 312 tins and packets for the Eastbrook food bank – a new record. The following Friday (1 October) Year 6 ran the charity coffee morning, which raised £418. Thank you to everyone who baked, bought or simply came along for a chat.\n\nIn class\nIn English we are reading 'The Lighthouse Keeper's Daughter' and writing diary entries from the point of view of the main character. In maths we are working on place value up to ten million and on long multiplication, so any times-tables practice at home makes a real difference. Our topic this half term is the Victorians; the children have loved handling the objects from the museum loan box, and their model workhouses will be on display in the hall after the holiday.\n\nPE is on Tuesdays and Thursdays. Please make sure your child has a named PE kit in school on both days, including trainers suitable for the field. Earrings must be removed or taped over by the children themselves.\n\nSecondary school applications\nThis is the big one for this term. We will hold an online information evening on secondary school applications on Tuesday 12 October from 18:30 to 19:30. Mrs Achterberg, our Year 6 lead, will explain how the process works, how to rank your preferences and what happens on offer day. Join here: https://meet.example.com/hpp-year6-info (no password needed; the session will not be recorded).\n\nAll applications must be submitted on the council's online portal by 31 October. Late applications are only considered after everyone who applied on time has been offered a place, so please don't leave it to the last minute.\n\nHalf term\nSchool closes for half term from Monday 25 October to Friday 29 October. We look forward to seeing everyone back, refreshed, on Monday 1 November.\n\nReminders\n– Please let the office know if your contact details have changed.\n– Water bottles only in class, please – no squash or juice.\n– Lost property is outside the office until the end of term, after which it goes to the uniform swap.\n\nWith best wishes,\nMr Thorne and Mrs Achterberg\nYear 6 Team",
+      "tags": [
+        "mail",
+        "long",
+        "past",
+        "link",
+        "deadline",
+        "span",
+        "several"
+      ],
+      "text": "Hollins Park Primary School\nYear 6 Newsletter – Autumn 1, Week 5\n\nDear Year 6 parents and carers,\n\nWhat a busy start to the year it has been! The children have settled brilliantly into their final year with us, and we have been so proud of the maturity they have shown in their new roles as playground buddies, librarians and eco-monitors. Thank you for all the support you give at home, especially with reading: our class reading tracker shows that 27 of 30 children have read at least four times a week since September.\n\nLooking back\nOn 24 September our harvest assembly collected 312 tins and packets for the Eastbrook food bank – a new record. The following Friday (1 October) Year 6 ran the charity coffee morning, which raised £418. Thank you to everyone who baked, bought or simply came along for a chat.\n\nIn class\nIn English we are reading 'The Lighthouse Keeper's Daughter' and writing diary entries from the point of view of the main character. In maths we are working on place value up to ten million and on long multiplication, so any times-tables practice at home makes a real difference. Our topic this half term is the Victorians; the children have loved handling the objects from the museum loan box, and their model workhouses will be on display in the hall after the holiday.\n\nPE is on Tuesdays and Thursdays. Please make sure your child has a named PE kit in school on both days, including trainers suitable for the field. Earrings must be removed or taped over by the children themselves.\n\nSecondary school applications\nThis is the big one for this term. We will hold an online information evening on secondary school applications on Tuesday 12 October from 18:30 to 19:30. Mrs Achterberg, our Year 6 lead, will explain how the process works, how to rank your preferences and what happens on offer day. Join here: https://meet.example.com/hpp-year6-info (no password needed; the session will not be recorded).\n\nAll applications must be submitted on the council's online portal by 31 October. Late applications are only considered after everyone who applied on time has been offered a place, so please don't leave it to the last minute.\n\nHalf term\nSchool closes for half term from Monday 25 October to Friday 29 October. We look forward to seeing everyone back, refreshed, on Monday 1 November.\n\nReminders\n– Please let the office know if your contact details have changed.\n– Water bottles only in class, please – no squash or juice.\n– Lost property is outside the office until the end of term, after which it goes to the uniform swap.\n\nWith best wishes,\nMr Thorne and Mrs Achterberg\nYear 6 Team"
+    },
+    {
+      "events": [],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-14",
+        "windowEndDate": "2026-12-20",
+        "title": "coffee"
+      },
+      "blind": false,
+      "id": "en-none-chat-maybe",
+      "lang": "en",
+      "ms": 551,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nWant to grab coffee sometime next week?\nMaybe! I'm pretty swamped right now, let me check and get back to you 🙈",
+      "tags": [
+        "none",
+        "chat"
+      ],
+      "text": "Want to grab coffee sometime next week?\nMaybe! I'm pretty swamped right now, let me check and get back to you 🙈"
+    },
+    {
+      "events": [],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-07",
+        "windowEndDate": "2026-12-13",
+        "title": "Greenleaf"
+      },
+      "blind": false,
+      "id": "en-none-newsletter",
+      "lang": "en",
+      "ms": 600,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nThis week at Greenleaf\n\nOur winter menu is here! Try the roasted pumpkin soup with toasted seeds, or our new oat-milk chai.\n\nOpening hours: Mon–Fri 8:00–18:00, Sat 9:00–14:00, closed on Sundays.\n\nFollow us on Instagram @greenleaf.example for daily specials.\nUnsubscribe: https://example.com/u/8812",
+      "tags": [
+        "none",
+        "mail"
+      ],
+      "text": "This week at Greenleaf\n\nOur winter menu is here! Try the roasted pumpkin soup with toasted seeds, or our new oat-milk chai.\n\nOpening hours: Mon–Fri 8:00–18:00, Sat 9:00–14:00, closed on Sundays.\n\nFollow us on Instagram @greenleaf.example for daily specials.\nUnsubscribe: https://example.com/u/8812"
+    },
+    {
+      "events": [],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "title": "Desk lamp"
+      },
+      "blind": false,
+      "id": "en-none-order",
+      "lang": "en",
+      "ms": 166,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nThanks for your order!\nOrder #A-99812, placed on 3 December 2026\n\n1 × Desk lamp, matte black €49.90\nShipping €4.90\n\nEstimated delivery: 9–11 December\nTrack your parcel: https://example.com/t/A-99812\nCustomer service: Mon–Fri 8–18",
+      "tags": [
+        "none",
+        "booking"
+      ],
+      "text": "Thanks for your order!\nOrder #A-99812, placed on 3 December 2026\n\n1 × Desk lamp, matte black   €49.90\nShipping   €4.90\n\nEstimated delivery: 9–11 December\nTrack your parcel: https://example.com/t/A-99812\nCustomer service: Mon–Fri 8–18"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "kind": "event",
+        "title": "New Year's Eve party",
+        "date": "12-31",
+        "startTime": "21:00",
+        "endTime": "00:00",
+        "location": "Gumpendorfer Str. 88, top floor"
+      },
+      "blind": false,
+      "id": "en-party-past-midnight",
+      "lang": "en",
+      "ms": 890,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nNew Year's Eve party at ours! 🎉\n31 December from 21:00 till 2am\nDress code: sparkly\nAddress: Gumpendorfer Str. 88, top floor",
+      "tags": [
+        "chat",
+        "midnight"
+      ],
+      "text": "New Year's Eve party at ours! 🎉\n31 December from 21:00 till 2am\nDress code: sparkly\nAddress: Gumpendorfer Str. 88, top floor"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "daysOfWeek": [
+          6
+        ],
+        "earliestTime": "19:00",
+        "latestTime": "20:00",
+        "title": "Live in Concert"
+      },
+      "blind": false,
+      "id": "en-poster-concert",
+      "lang": "en",
+      "ms": 445,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nTHE NIGHT OWLS\nLIVE IN CONCERT\nSAT\n19.12.\nDOORS 19:00\nSHOW 20:00\nFLUCC WANNE\nPRATERSTERN 5\nTICKETS €18 / €22 AT THE DOOR\nflucc.at",
+      "tags": [
+        "image",
+        "poster",
+        "doors"
+      ],
+      "text": "THE NIGHT OWLS\nLIVE IN CONCERT\nSAT\n19.12.\nDOORS 19:00\nSHOW 20:00\nFLUCC WANNE\nPRATERSTERN 5\nTICKETS €18 / €22 AT THE DOOR\nflucc.at"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        },
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "daysOfWeek": [
+          12
+        ],
+        "earliestTime": "20:30",
+        "latestTime": "21:00",
+        "title": "FILM NIGHTS"
+      },
+      "blind": false,
+      "id": "en-poster-film-nights",
+      "lang": "en",
+      "ms": 801,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nFILM NIGHTS\nAT THE VOLKSKINO\nMON 14.12. THE LIGHTHOUSE KEEPER\nMON 21.12. SNOW ON THE HARBOUR\nMON 28.12. A QUIET WINTER\nSTART 20:30\nFREE ENTRY · DONATIONS WELCOME",
+      "tags": [
+        "image",
+        "poster",
+        "several"
+      ],
+      "text": "FILM NIGHTS\nAT THE VOLKSKINO\nMON 14.12. THE LIGHTHOUSE KEEPER\nMON 21.12. SNOW ON THE HARBOUR\nMON 28.12. A QUIET WINTER\nSTART 20:30\nFREE ENTRY · DONATIONS WELCOME"
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-save-the-date-year",
+      "lang": "en",
+      "ms": 202,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\nSave the date!\nOur 10-year class reunion is on Saturday, 5 June 2027 at the Old Mill, Riverside Road.\nMore details to follow.",
+      "tags": [
+        "year"
+      ],
+      "text": "Save the date!\nOur 10-year class reunion is on Saturday, 5 June 2027 at the Old Mill, Riverside Road.\nMore details to follow."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "kind": "event",
+        "title": "Yoga",
+        "date": "2026-12-12",
+        "startTime": "09:00",
+        "endTime": "10:15",
+        "location": "Stadtpark, near the Kursalon"
+      },
+      "blind": false,
+      "id": "en-screenshot-calendar-invite",
+      "lang": "en",
+      "ms": 857,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\n10:02\nInbox\nYoga in the park\nSaturday, Dec 12\n9:00 – 10:15 AM\nStadtpark, near the Kursalon\nAccept Maybe Decline\nBring your own mat. If it rains we move to the studio.",
+      "tags": [
+        "image",
+        "mail"
+      ],
+      "text": "10:02\nInbox\nYoga in the park\nSaturday, Dec 12\n9:00 – 10:15 AM\nStadtpark, near the Kursalon\nAccept   Maybe   Decline\nBring your own mat. If it rains we move to the studio."
+    },
+    {
+      "events": [
+        {
+          "failed": [
+            "found",
+            "title",
+            "day",
+            "lastDay",
+            "times",
+            "place"
+          ],
+          "got": "-"
+        }
+      ],
+      "madeUp": [],
+      "unread": true,
+      "answer": {
+        "windowStartDate": "2026-12-08",
+        "windowEndDate": "2026-12-08",
+        "earliestTime": "12:30",
+        "latestTime": "14:00",
+        "title": "Café Prückel"
+      },
+      "blind": false,
+      "id": "en-screenshot-chat-lunch",
+      "lang": "en",
+      "ms": 793,
+      "prompt": "Events from a text as JSON.\nDays: Mon 2026-12-07 (today), Tue 2026-12-08, Wed 2026-12-09, Thu 2026-12-10, Fri 2026-12-11, Sat 2026-12-12, Sun 2026-12-13, Mon 2026-12-14, Tue 2026-12-15, Wed 2026-12-16, Thu 2026-12-17, Fri 2026-12-18, Sat 2026-12-19, Sun 2026-12-20\nText:\n9:41\n< 3\nAnna\niMessage\nToday 09:12\nAre you free for lunch tomorrow?\nSure! 12:30?\nPerfect, let's do Café Prückel\nDelivered\niMessage",
+      "tags": [
+        "image",
+        "chat",
+        "relative"
+      ],
+      "text": "9:41\n< 3\nAnna\niMessage\nToday 09:12\nAre you free for lunch tomorrow?\nSure! 12:30?\nPerfect, let's do Café Prückel\nDelivered\niMessage"
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    },
+    {
+      "blind": true,
+      "ok": false
+    }
+  ],
+  "pipeline": "tuned",
+  "provider": "openai:assistant-v5",
+  "score": {
+    "cases": 0,
+    "events": 120,
+    "fields": {
+      "found": 0,
+      "title": 0,
+      "day": 0,
+      "lastDay": 0,
+      "times": 0,
+      "place": 0
+    },
+    "madeUp": 0,
+    "total": 78
+  },
+  "settings": "http://127.0.0.1:8090/v1; tuned prompt v5",
+  "sha": "d57e3c41-dirty",
+  "timeZone": "Europe/Vienna",
+  "when": "2026-12-07T17:45:34.745Z"
+}

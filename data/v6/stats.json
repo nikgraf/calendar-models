@@ -1,0 +1,130 @@
+{
+  "ask": {
+    "acts": 191,
+    "followUps": 675,
+    "left": 3,
+    "nothing": 161,
+    "questions": 1774
+  },
+  "asSaid": {
+    "day": 633,
+    "except": 215,
+    "lastDay": 57,
+    "lastLength": 20,
+    "lastMonthDay": 71,
+    "lastUnfit": 8,
+    "length": 148,
+    "monthDay": 989,
+    "noAlert": 157,
+    "noDay": 7412,
+    "offset": 146,
+    "shift": 151,
+    "stretch": 113,
+    "timeUnfit": 50,
+    "unfit": 153
+  },
+  "byFocus": {
+    "chatty": 457,
+    "allDay": 459,
+    "clock": 434,
+    "long": 443,
+    "days": 441,
+    "short": 368,
+    "people": 451,
+    "ranges": 475,
+    "meals": 464,
+    "repeats": 440,
+    "followUps": 599,
+    "places": 453,
+    "notes": 471,
+    "hard": 404,
+    "farDays": 430,
+    "renames": 692,
+    "ruledOut": 459,
+    "guestEdits": 475,
+    "kindSwitch": 548,
+    "shifts": 470,
+    "alertEdits": 528,
+    "repeatEdits": 556,
+    "errands": 371,
+    "guestTurns": 445,
+    "journeys": 352,
+    "outings": 365,
+    "laterTurns": 499,
+    "narrowing": 424,
+    "todoPlaces": 343,
+    "spans": 370,
+    "typos": 256,
+    "calendars": 309,
+    "again": 528,
+    "lists": 398,
+    "copyOnDay": 292,
+    "copyFromToday": 290,
+    "copyAfter": 256,
+    "stretch": 347,
+    "holidays": 271
+  },
+  "byJob": {
+    "ask": {
+      "en": 1212,
+      "de": 1237
+    },
+    "capture": {
+      "en": 1113,
+      "de": 1134
+    },
+    "draft": {
+      "en": 8311,
+      "de": 8322
+    },
+    "finder": {
+      "en": 1403,
+      "de": 926
+    }
+  },
+  "byLanguage": {
+    "en": 12039,
+    "de": 11619
+  },
+  "capture": {
+    "events": 3625,
+    "left": 0,
+    "none": 546,
+    "texts": 2247,
+    "unlabelled": 65
+  },
+  "containers": {
+    "lines": {
+      "both": 6329,
+      "calendars": 4029,
+      "lists": 2426,
+      "none": 3849
+    },
+    "named": {
+      "calendar": 165,
+      "list": 219,
+      "lost": 0
+    },
+    "savedTurns": 374
+  },
+  "first": 11063,
+  "held": 71,
+  "later": 5570,
+  "nothing": 85,
+  "skipped": 1,
+  "finder": {
+    "left": 11,
+    "lengthLeftOut": 1482,
+    "sentences": 2329,
+    "skipped": 9,
+    "untitled": 382
+  },
+  "left": 256,
+  "threads": 11064,
+  "train": 22471,
+  "valid": 1187,
+  "votes": {
+    "apart": 3960,
+    "asked": 16705
+  }
+}
