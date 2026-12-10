@@ -1,0 +1,134 @@
+{
+  "addresses": 0,
+  "ask": {
+    "acts": 191,
+    "followUps": 675,
+    "left": 3,
+    "nothing": 161,
+    "questions": 1774
+  },
+  "asSaid": {
+    "day": 691,
+    "except": 215,
+    "lastDay": 71,
+    "lastLength": 24,
+    "lastMonthDay": 74,
+    "lastUnfit": 9,
+    "length": 149,
+    "monthDay": 1013,
+    "noAlert": 157,
+    "noDay": 7844,
+    "offset": 146,
+    "shift": 151,
+    "stretch": 114,
+    "timeUnfit": 53,
+    "unfit": 171
+  },
+  "byFocus": {
+    "chatty": 457,
+    "allDay": 459,
+    "clock": 498,
+    "long": 443,
+    "days": 441,
+    "short": 368,
+    "people": 505,
+    "ranges": 526,
+    "meals": 526,
+    "repeats": 440,
+    "followUps": 599,
+    "places": 504,
+    "notes": 471,
+    "hard": 404,
+    "farDays": 430,
+    "renames": 692,
+    "ruledOut": 459,
+    "guestEdits": 475,
+    "kindSwitch": 548,
+    "shifts": 470,
+    "alertEdits": 528,
+    "repeatEdits": 556,
+    "errands": 429,
+    "guestTurns": 445,
+    "journeys": 410,
+    "outings": 416,
+    "laterTurns": 499,
+    "narrowing": 424,
+    "todoPlaces": 402,
+    "spans": 430,
+    "typos": 256,
+    "calendars": 309,
+    "again": 528,
+    "lists": 398,
+    "copyOnDay": 292,
+    "copyFromToday": 290,
+    "copyAfter": 256,
+    "stretch": 347,
+    "holidays": 271,
+    "unlisted": 342
+  },
+  "byJob": {
+    "ask": {
+      "en": 1212,
+      "de": 1237
+    },
+    "capture": {
+      "en": 1912,
+      "de": 1971
+    },
+    "draft": {
+      "en": 8768,
+      "de": 8775
+    },
+    "finder": {
+      "en": 1547,
+      "de": 1070
+    }
+  },
+  "byLanguage": {
+    "en": 13439,
+    "de": 13053
+  },
+  "capture": {
+    "events": 15920,
+    "left": 0,
+    "none": 578,
+    "stale": 0,
+    "texts": 3883,
+    "unlabelled": 143
+  },
+  "containers": {
+    "lines": {
+      "both": 6846,
+      "calendars": 4182,
+      "lists": 2497,
+      "none": 4018
+    },
+    "named": {
+      "calendar": 233,
+      "list": 265,
+      "lost": 0
+    },
+    "savedTurns": 374
+  },
+  "first": 11743,
+  "held": 71,
+  "later": 5800,
+  "nothing": 88,
+  "skipped": 1,
+  "unsaid": 9,
+  "finder": {
+    "left": 11,
+    "lengthLeftOut": 1680,
+    "sentences": 2617,
+    "skipped": 11,
+    "untitled": 395
+  },
+  "left": 256,
+  "threads": 11750,
+  "train": 25167,
+  "valid": 1325,
+  "votes": {
+    "apart": 4175,
+    "asked": 17624
+  }
+}

@@ -1,0 +1,4568 @@
+{
+  "cases": [
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "focus"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "90",
+            "title": "focus"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "90",
+            "title": "focus"
+          }
+        }
+      },
+      "blind": false,
+      "id": "focus-90-next-week-mornings",
+      "lang": "en",
+      "ms": 383,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 90 min for focus next week, mornings",
+      "text": "Find 90 min for focus next week, mornings"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "12:00",
+        "latestTime": "17:00",
+        "title": "call with Anna"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "30",
+            "title": "call with Anna"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "30",
+            "title": "call with Anna"
+          }
+        }
+      },
+      "blind": false,
+      "id": "call-anna-tomorrow-afternoon",
+      "lang": "en",
+      "ms": 353,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When can I fit a 30 minute call with Anna tomorrow afternoon?",
+      "text": "When can I fit a 30 minute call with Anna tomorrow afternoon?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25",
+        "title": "walk"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "walk"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "walk"
+          }
+        }
+      },
+      "blind": false,
+      "id": "walk-hour-today",
+      "lang": "en",
+      "ms": 240,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find an hour for a walk today",
+      "text": "Find an hour for a walk today"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "two-hours-this-week",
+      "lang": "en",
+      "ms": 224,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 2 hours this week",
+      "text": "Find 2 hours this week"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "daysOfWeek": [
+          4
+        ],
+        "earliestTime": "11:30",
+        "latestTime": "14:00",
+        "title": "lunch"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "30",
+            "title": "lunch"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "30",
+            "title": "lunch"
+          }
+        }
+      },
+      "blind": false,
+      "id": "half-hour-lunch-thursday",
+      "lang": "en",
+      "ms": 365,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Half an hour at lunch on Thursday",
+      "text": "Half an hour at lunch on Thursday"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "18:00",
+        "latestTime": "21:00",
+        "title": "dinner with Tom"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "dinner with Tom"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "dinner with Tom"
+          }
+        }
+      },
+      "blind": false,
+      "id": "dinner-tom-next-week",
+      "lang": "en",
+      "ms": 318,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When can I have dinner with Tom next week?",
+      "text": "When can I have dinner with Tom next week?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "earliestTime": "17:00",
+        "title": "run"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "run"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "run"
+          }
+        }
+      },
+      "blind": false,
+      "id": "run-weekdays-after-5",
+      "lang": "en",
+      "ms": 212,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 45 minutes on weekdays after 5pm for a run",
+      "text": "Find 45 minutes on weekdays after 5pm for a run"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          6,
+          7
+        ],
+        "earliestTime": "08:00",
+        "latestTime": "12:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "two-hours-weekend-morning",
+      "lang": "en",
+      "ms": 356,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Two hours on the weekend, in the morning",
+      "text": "Two hours on the weekend, in the morning"
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          2,
+          4
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "45",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "45",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "tuesday-or-thursday-next-week",
+      "lang": "en",
+      "ms": 254,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 45 min on Tuesday or Thursday next week",
+      "text": "45 min on Tuesday or Thursday next week"
+    },
+    {
+      "answer": {
+        "durationMinutes": 20,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "latestTime": "10:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "–10:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "20",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "–10:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "20",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "twenty-min-tomorrow-before-10",
+      "lang": "en",
+      "ms": 269,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 20 minutes tomorrow before 10",
+      "text": "Find 20 minutes tomorrow before 10"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "earliestTime": "14:00",
+        "latestTime": "16:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "14:00–16:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "14:00–16:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "hour-between-2-and-4",
+      "lang": "en",
+      "ms": 324,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find an hour between 2 and 4pm this week",
+      "text": "Find an hour between 2 and 4pm this week"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "title": "quarterly review"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "90",
+            "title": "quarterly review"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "90",
+            "title": "quarterly review"
+          }
+        }
+      },
+      "blind": false,
+      "id": "review-next-two-weeks",
+      "lang": "en",
+      "ms": 262,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 90 minutes in the next two weeks for the quarterly review",
+      "text": "Find 90 minutes in the next two weeks for the quarterly review"
+    },
+    {
+      "answer": {
+        "durationMinutes": 40,
+        "earliestTime": "17:00",
+        "latestTime": "21:00",
+        "title": "practice guitar"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "40",
+            "title": "practice guitar"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "40",
+            "title": "practice guitar"
+          }
+        }
+      },
+      "blind": false,
+      "id": "guitar-evening",
+      "lang": "en",
+      "ms": 209,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When can I practice guitar for 40 minutes in the evening?",
+      "text": "When can I practice guitar for 40 minutes in the evening?"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "earliestTime": "07:00",
+        "latestTime": "10:00",
+        "title": "breakfast with Sarah"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "07:00–10:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "breakfast with Sarah"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "07:00–10:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "breakfast with Sarah"
+          }
+        }
+      },
+      "blind": false,
+      "id": "breakfast-sarah-this-week",
+      "lang": "en",
+      "ms": 332,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find time for breakfast with Sarah this week",
+      "text": "Find time for breakfast with Sarah this week"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-27",
+        "windowEndDate": "2026-11-27"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "free-hour-day-after-tomorrow",
+      "lang": "en",
+      "ms": 225,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find a free hour the day after tomorrow",
+      "text": "Find a free hour the day after tomorrow"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,6,7",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,6,7",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "thirty-min-except-friday",
+      "lang": "en",
+      "ms": 161,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 30 minutes any day except Friday",
+      "text": "Find 30 minutes any day except Friday"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "title": "workout"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "90",
+            "title": "workout"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "90",
+            "title": "workout"
+          }
+        }
+      },
+      "blind": false,
+      "id": "workout-one-and-a-half-hours",
+      "lang": "en",
+      "ms": 270,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 1.5 hours for a workout this week",
+      "text": "Find 1.5 hours for a workout this week"
+    },
+    {
+      "answer": {
+        "durationMinutes": 180,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "deep work"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-30..2026-12-06 on 1,2,3,4,5",
+            "duration": "180",
+            "title": "deep work"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-30..2026-12-06 on 1,2,3,4,5",
+            "duration": "180",
+            "title": "deep work"
+          }
+        }
+      },
+      "blind": false,
+      "id": "deep-work-weekday-mornings",
+      "lang": "en",
+      "ms": 500,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 3 hours of deep work on weekday mornings next week",
+      "text": "3 hours of deep work on weekday mornings next week"
+    },
+    {
+      "answer": {
+        "durationMinutes": 15,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25",
+        "title": "sync with Tom"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "15",
+            "title": "sync with Tom"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "15",
+            "title": "sync with Tom"
+          }
+        }
+      },
+      "blind": false,
+      "id": "sync-tom-15-today",
+      "lang": "en",
+      "ms": 317,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 15 minutes for a sync with Tom today",
+      "text": "Find 15 minutes for a sync with Tom today"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "11:30",
+        "latestTime": "14:00",
+        "title": "lunch with Anna"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "lunch with Anna"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "lunch with Anna"
+          }
+        }
+      },
+      "blind": false,
+      "id": "lunch-anna-next-week",
+      "lang": "en",
+      "ms": 454,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When could I do lunch with Anna next week?",
+      "text": "When could I do lunch with Anna next week?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "14:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "14:00–",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "14:00–",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "hour-after-lunch-tomorrow",
+      "lang": "en",
+      "ms": 381,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find an hour after lunch tomorrow",
+      "text": "Find an hour after lunch tomorrow"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-11-30",
+        "daysOfWeek": [
+          1
+        ],
+        "title": "workshop"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-11-30 on 1",
+            "duration": "120",
+            "title": "workshop"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-11-30 on 1",
+            "duration": "120",
+            "title": "workshop"
+          }
+        }
+      },
+      "blind": false,
+      "id": "workshop-2h-monday",
+      "lang": "en",
+      "ms": 396,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find time for a 2h workshop on Monday",
+      "text": "Find time for a 2h workshop on Monday"
+    },
+    {
+      "answer": {
+        "durationMinutes": 25,
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-28",
+        "daysOfWeek": [
+          6
+        ],
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "haircut"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-28..2026-11-28 on 6",
+            "duration": "25",
+            "title": "haircut"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-28..2026-11-28 on 6",
+            "duration": "25",
+            "title": "haircut"
+          }
+        }
+      },
+      "blind": false,
+      "id": "haircut-saturday-morning",
+      "lang": "en",
+      "ms": 475,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: I need 25 minutes for a haircut on Saturday morning",
+      "text": "I need 25 minutes for a haircut on Saturday morning"
+    },
+    {
+      "answer": {
+        "durationMinutes": 50,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25",
+        "daysOfWeek": [
+          3
+        ],
+        "earliestTime": "12:00",
+        "latestTime": "17:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-25..2026-11-25 on 3",
+            "duration": "50",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-25..2026-11-25 on 3",
+            "duration": "50",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fifty-min-wednesday-afternoon",
+      "lang": "en",
+      "ms": 528,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When am I free for 50 minutes on Wednesday afternoon?",
+      "text": "When am I free for 50 minutes on Wednesday afternoon?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "Fokuszeit"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "90",
+            "title": "Fokuszeit"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "90",
+            "title": "Fokuszeit"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fokus-90-naechste-woche-vormittags",
+      "lang": "de",
+      "ms": 466,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 90 Minuten für Fokuszeit nächste Woche vormittags",
+      "text": "Finde 90 Minuten für Fokuszeit nächste Woche vormittags"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "12:00",
+        "latestTime": "17:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "stunde-morgen-nachmittag",
+      "lang": "de",
+      "ms": 390,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann habe ich morgen Nachmittag eine Stunde Zeit?",
+      "text": "Wann habe ich morgen Nachmittag eine Stunde Zeit?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "title": "Sport"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "90",
+            "title": "Sport"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "90",
+            "title": "Sport"
+          }
+        }
+      },
+      "blind": false,
+      "id": "sport-eineinhalb-stunden",
+      "lang": "de",
+      "ms": 281,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Eineinhalb Stunden für Sport diese Woche",
+      "text": "Eineinhalb Stunden für Sport diese Woche"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-27",
+        "windowEndDate": "2026-11-27",
+        "title": "mit Anna telefonieren"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "30",
+            "title": "mit Anna telefonieren"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "30",
+            "title": "mit Anna telefonieren"
+          }
+        }
+      },
+      "blind": false,
+      "id": "anna-telefonieren-uebermorgen",
+      "lang": "de",
+      "ms": 291,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann kann ich übermorgen 30 Minuten mit Anna telefonieren?",
+      "text": "Wann kann ich übermorgen 30 Minuten mit Anna telefonieren?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          6,
+          7
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zwei-stunden-wochenende",
+      "lang": "de",
+      "ms": 287,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Zwei Stunden am Wochenende",
+      "text": "Zwei Stunden am Wochenende"
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "earliestTime": "18:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "werktags-nach-18",
+      "lang": "de",
+      "ms": 215,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 45 Minuten werktags nach 18 Uhr",
+      "text": "Finde 45 Minuten werktags nach 18 Uhr"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "18:00",
+        "latestTime": "21:00",
+        "title": "Abendessen mit Tom"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "Abendessen mit Tom"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "Abendessen mit Tom"
+          }
+        }
+      },
+      "blind": false,
+      "id": "abendessen-tom-naechste-woche",
+      "lang": "de",
+      "ms": 361,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann passt ein Abendessen mit Tom nächste Woche?",
+      "text": "Wann passt ein Abendessen mit Tom nächste Woche?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25",
+        "earliestTime": "17:00",
+        "latestTime": "21:00",
+        "title": "Lesen"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "Lesen"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "Lesen"
+          }
+        }
+      },
+      "blind": false,
+      "id": "lesen-heute-abend",
+      "lang": "de",
+      "ms": 381,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Eine Stunde heute Abend für Lesen",
+      "text": "Eine Stunde heute Abend für Lesen"
+    },
+    {
+      "answer": {
+        "durationMinutes": 20,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "latestTime": "10:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "–10:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "20",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "–10:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "20",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zwanzig-minuten-morgen-vor-10",
+      "lang": "de",
+      "ms": 305,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 20 Minuten morgen vor 10 Uhr",
+      "text": "Finde 20 Minuten morgen vor 10 Uhr"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "earliestTime": "11:30",
+        "latestTime": "14:00",
+        "title": "Mittagessen mit Sarah"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "30",
+            "title": "Mittagessen mit Sarah"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "30",
+            "title": "Mittagessen mit Sarah"
+          }
+        }
+      },
+      "blind": false,
+      "id": "mittagessen-sarah-halbe-stunde",
+      "lang": "de",
+      "ms": 404,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Mittagessen mit Sarah diese Woche, eine halbe Stunde",
+      "text": "Mittagessen mit Sarah diese Woche, eine halbe Stunde"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "daysOfWeek": [
+          4
+        ],
+        "title": "Spaziergang"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "60",
+            "title": "Spaziergang"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "60",
+            "title": "Spaziergang"
+          }
+        }
+      },
+      "blind": false,
+      "id": "spaziergang-donnerstag",
+      "lang": "de",
+      "ms": 272,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Zeit für einen Spaziergang am Donnerstag",
+      "text": "Zeit für einen Spaziergang am Donnerstag"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "title": "Steuererklärung"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "Steuererklärung"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "Steuererklärung"
+          }
+        }
+      },
+      "blind": false,
+      "id": "steuererklaerung-zwei-wochen",
+      "lang": "de",
+      "ms": 286,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 2 Stunden in den nächsten zwei Wochen für die Steuererklärung",
+      "text": "Finde 2 Stunden in den nächsten zwei Wochen für die Steuererklärung"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          2,
+          4
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "dienstags-donnerstags-naechste-woche",
+      "lang": "de",
+      "ms": 286,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Dienstags oder donnerstags eine Stunde nächste Woche",
+      "text": "Dienstags oder donnerstags eine Stunde nächste Woche"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "14:00",
+        "latestTime": "16:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "14:00–16:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "14:00–16:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zwischen-14-und-16-naechste-woche",
+      "lang": "de",
+      "ms": 348,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann habe ich nächste Woche zwischen 14 und 16 Uhr eine Stunde frei?",
+      "text": "Wann habe ich nächste Woche zwischen 14 und 16 Uhr eine Stunde frei?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "daysOfWeek": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 2,3,4,5,6,7",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 2,3,4,5,6,7",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "dreissig-minuten-ausser-montag",
+      "lang": "de",
+      "ms": 166,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 30 Minuten außer Montag",
+      "text": "Finde 30 Minuten außer Montag"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-28",
+        "daysOfWeek": [
+          6
+        ],
+        "earliestTime": "07:00",
+        "latestTime": "10:00",
+        "title": "Frühstück mit Anna"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "07:00–10:00",
+            "dates": "2026-11-28..2026-11-28 on 6",
+            "duration": "60",
+            "title": "Frühstück mit Anna"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "07:00–10:00",
+            "dates": "2026-11-28..2026-11-28 on 6",
+            "duration": "60",
+            "title": "Frühstück mit Anna"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fruehstueck-anna-samstag",
+      "lang": "de",
+      "ms": 389,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Frühstück mit Anna am Samstag",
+      "text": "Frühstück mit Anna am Samstag"
+    },
+    {
+      "answer": {
+        "durationMinutes": 35
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "35",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "35",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "bare-35-minutes",
+      "lang": "en",
+      "ms": 81,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 35 minutes",
+      "text": "Find 35 minutes"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "90",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "90",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "bare-ninety-tomorrow",
+      "lang": "en",
+      "ms": 241,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Ninety minutes tomorrow",
+      "text": "Ninety minutes tomorrow"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-27",
+        "windowEndDate": "2026-11-27",
+        "daysOfWeek": [
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27 on 5",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27 on 5",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "bare-free-hour-friday",
+      "lang": "en",
+      "ms": 273,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Is there a free hour on Friday?",
+      "text": "Is there a free hour on Friday?"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25",
+        "earliestTime": "12:00",
+        "latestTime": "17:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "bare-slot-this-afternoon",
+      "lang": "en",
+      "ms": 316,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Any free slot this afternoon?",
+      "text": "Any free slot this afternoon?"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "45",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "45",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "bare-45-today",
+      "lang": "en",
+      "ms": 240,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 45 minutes today",
+      "text": "45 minutes today"
+    },
+    {
+      "answer": {
+        "durationMinutes": 20,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "20",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "20",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "bare-20-this-week",
+      "lang": "en",
+      "ms": 239,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Look for 20 minutes this week",
+      "text": "Look for 20 minutes this week"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "bare-gaps-next-week",
+      "lang": "en",
+      "ms": 201,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Any gaps next week?",
+      "text": "Any gaps next week?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 35
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "35",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "35",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "nur-35-minuten",
+      "lang": "de",
+      "ms": 83,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 35 Minuten",
+      "text": "Finde 35 Minuten"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "nur-zwei-stunden-naechste-woche",
+      "lang": "de",
+      "ms": 247,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Such mir zwei Stunden nächste Woche",
+      "text": "Such mir zwei Stunden nächste Woche"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-27",
+        "windowEndDate": "2026-11-27",
+        "daysOfWeek": [
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27 on 5",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-27..2026-11-27 on 5",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "nur-freitag-stunde-frei",
+      "lang": "de",
+      "ms": 269,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Habe ich am Freitag eine Stunde frei?",
+      "text": "Habe ich am Freitag eine Stunde frei?"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "45",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "45",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "nur-45-heute",
+      "lang": "de",
+      "ms": 245,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 45 Minuten heute",
+      "text": "45 Minuten heute"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "nur-luecken-diese-woche",
+      "lang": "de",
+      "ms": 212,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Lücken diese Woche?",
+      "text": "Lücken diese Woche?"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fortnight-hour",
+      "lang": "en",
+      "ms": 238,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find an hour in the next two weeks",
+      "text": "Find an hour in the next two weeks"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "title": "tax return"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "tax return"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "tax return"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fortnight-14-days-tax-return",
+      "lang": "en",
+      "ms": 274,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Two hours sometime in the next 14 days for the tax return",
+      "text": "Two hours sometime in the next 14 days for the tax return"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "earliestTime": "08:00",
+        "latestTime": "12:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "90",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "90",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fortnight-mornings-only",
+      "lang": "en",
+      "ms": 347,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 90 minutes over the next two weeks, mornings only",
+      "text": "Find 90 minutes over the next two weeks, mornings only"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "earliestTime": "12:00",
+        "latestTime": "17:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fortnight-coming-afternoon",
+      "lang": "en",
+      "ms": 349,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: A free afternoon hour in the coming two weeks",
+      "text": "A free afternoon hour in the coming two weeks"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "title": "Keller"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "Keller"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "Keller"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zwei-wochen-14-tage-keller",
+      "lang": "de",
+      "ms": 284,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Zwei Stunden in den kommenden 14 Tagen für den Keller",
+      "text": "Zwei Stunden in den kommenden 14 Tagen für den Keller"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "earliestTime": "11:30",
+        "latestTime": "14:00",
+        "title": "Mittagessen mit Jörg"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "60",
+            "title": "Mittagessen mit Jörg"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "60",
+            "title": "Mittagessen mit Jörg"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zwei-wochen-mittagessen-joerg",
+      "lang": "de",
+      "ms": 372,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann passt in den nächsten zwei Wochen ein Mittagessen mit Jörg?",
+      "text": "Wann passt in den nächsten zwei Wochen ein Mittagessen mit Jörg?"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,3,4,5,6,7",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,3,4,5,6,7",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "days-next-week-not-monday",
+      "lang": "en",
+      "ms": 327,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find an hour next week, but not on Monday",
+      "text": "Find an hour next week, but not on Monday"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "daysOfWeek": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,4,5",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,4,5",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "days-weekday-not-wednesday",
+      "lang": "en",
+      "ms": 144,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 30 minutes on a weekday, not Wednesday",
+      "text": "30 minutes on a weekday, not Wednesday"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": false
+        },
+        "rules": {
+          "ok": false
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-02",
+        "daysOfWeek": [
+          1,
+          3
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [
+            "dates"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-02 on 1,3",
+            "duration": "45",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [
+            "dates"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-02 on 1,3",
+            "duration": "45",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "days-monday-or-wednesday",
+      "lang": "en",
+      "ms": 285,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 45 minutes on Monday or Wednesday",
+      "text": "Find 45 minutes on Monday or Wednesday"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          2,
+          3,
+          4
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,3,4",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 2,3,4",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "days-three-next-week",
+      "lang": "en",
+      "ms": 297,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: An hour on Tuesday, Wednesday or Thursday next week",
+      "text": "An hour on Tuesday, Wednesday or Thursday next week"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-29"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "days-free-hour-weekend",
+      "lang": "en",
+      "ms": 242,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: A free hour on the weekend",
+      "text": "A free hour on the weekend"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          6,
+          7
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "days-saturday-or-sunday",
+      "lang": "en",
+      "ms": 292,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 2 hours on Saturday or Sunday",
+      "text": "Find 2 hours on Saturday or Sunday"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [
+            "dates"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,5",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [
+            "dates"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,5",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "tage-werktag-nicht-mittwochs",
+      "lang": "de",
+      "ms": 147,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 30 Minuten an einem Werktag, nur nicht mittwochs",
+      "text": "30 Minuten an einem Werktag, nur nicht mittwochs"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29"
+      },
+      "arms": {
+        "raw": {
+          "failed": [
+            "dates"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [
+            "dates"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "tage-diese-woche-kein-wochenende",
+      "lang": "de",
+      "ms": 247,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Zwei Stunden diese Woche, nicht am Wochenende",
+      "text": "Zwei Stunden diese Woche, nicht am Wochenende"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          6,
+          7
+        ],
+        "title": "Garten"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "60",
+            "title": "Garten"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "60",
+            "title": "Garten"
+          }
+        }
+      },
+      "blind": false,
+      "id": "tage-wochenende-garten",
+      "lang": "de",
+      "ms": 309,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Eine Stunde am Wochenende für den Garten",
+      "text": "Eine Stunde am Wochenende für den Garten"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5,6",
+            "duration": "90",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5,6",
+            "duration": "90",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "tage-jeden-tag-ausser-sonntag",
+      "lang": "de",
+      "ms": 169,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 90 Minuten, jeden Tag außer Sonntag",
+      "text": "Finde 90 Minuten, jeden Tag außer Sonntag"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "15:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "15:00–",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "15:00–",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "clock-tomorrow-after-3",
+      "lang": "en",
+      "ms": 300,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find an hour tomorrow after 3pm",
+      "text": "Find an hour tomorrow after 3pm"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "daysOfWeek": [
+          4
+        ],
+        "latestTime": "12:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "–12:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "–12:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "clock-before-noon-thursday",
+      "lang": "en",
+      "ms": 321,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: A 30 minute slot on Thursday, any time before noon",
+      "text": "A 30 minute slot on Thursday, any time before noon"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "earliestTime": "09:00",
+        "latestTime": "17:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "09:00–17:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "09:00–17:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "clock-not-before-9-not-after-5",
+      "lang": "en",
+      "ms": 355,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: An hour this week, not before 9 and not after 5",
+      "text": "An hour this week, not before 9 and not after 5"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-27",
+        "windowEndDate": "2026-11-27",
+        "daysOfWeek": [
+          5
+        ],
+        "earliestTime": "13:00",
+        "latestTime": "18:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "13:00–18:00",
+            "dates": "2026-11-27..2026-11-27 on 5",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "13:00–18:00",
+            "dates": "2026-11-27..2026-11-27 on 5",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "clock-friday-1-to-6",
+      "lang": "en",
+      "ms": 389,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 2 hours on Friday between 1 and 6pm",
+      "text": "Find 2 hours on Friday between 1 and 6pm"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "latestTime": "09:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "–09:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "–09:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "clock-half-an-hour-before-9",
+      "lang": "en",
+      "ms": 296,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Is there half an hour free before 9 tomorrow?",
+      "text": "Is there half an hour free before 9 tomorrow?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "08:00",
+        "latestTime": "10:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–10:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–10:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "clock-next-week-8-to-10",
+      "lang": "en",
+      "ms": 350,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find an hour next week between 8 and 10 in the morning",
+      "text": "Find an hour next week between 8 and 10 in the morning"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "daysOfWeek": [
+          4
+        ],
+        "latestTime": "12:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "–12:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "–12:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "uhr-donnerstag-vor-12",
+      "lang": "de",
+      "ms": 325,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 30 Minuten am Donnerstag vor 12 Uhr",
+      "text": "30 Minuten am Donnerstag vor 12 Uhr"
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "10:00",
+        "latestTime": "12:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "10:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "45",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "10:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "45",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "uhr-zwischen-10-und-12",
+      "lang": "de",
+      "ms": 350,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 45 Minuten morgen zwischen 10 und 12",
+      "text": "45 Minuten morgen zwischen 10 und 12"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25",
+        "earliestTime": "16:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "16:00–",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "16:00–",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "uhr-heute-nach-16",
+      "lang": "de",
+      "ms": 304,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann habe ich heute nach 16 Uhr eine Stunde Zeit?",
+      "text": "Wann habe ich heute nach 16 Uhr eine Stunde Zeit?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 40,
+        "windowStartDate": "2026-11-27",
+        "windowEndDate": "2026-11-27",
+        "latestTime": "09:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "–09:00",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "40",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "–09:00",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "40",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "uhr-40-minuten-vor-9",
+      "lang": "de",
+      "ms": 298,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 40 Minuten übermorgen vor 9",
+      "text": "40 Minuten übermorgen vor 9"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "coffee with Sarah"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "coffee with Sarah"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "coffee with Sarah"
+          }
+        }
+      },
+      "blind": false,
+      "id": "purpose-coffee-sarah-morning",
+      "lang": "en",
+      "ms": 356,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find time for a coffee with Sarah tomorrow morning",
+      "text": "Find time for a coffee with Sarah tomorrow morning"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-28",
+        "daysOfWeek": [
+          6
+        ],
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "run"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-28..2026-11-28 on 6",
+            "duration": "60",
+            "title": "run"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-28..2026-11-28 on 6",
+            "duration": "60",
+            "title": "run"
+          }
+        }
+      },
+      "blind": false,
+      "id": "purpose-run-saturday-morning",
+      "lang": "en",
+      "ms": 371,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When could I go for a run on Saturday morning?",
+      "text": "When could I go for a run on Saturday morning?"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-29",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          7
+        ],
+        "earliestTime": "18:00",
+        "latestTime": "21:00",
+        "title": "Dinner with Anna"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-29..2026-11-29 on 7",
+            "duration": "60",
+            "title": "Dinner with Anna"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-29..2026-11-29 on 7",
+            "duration": "60",
+            "title": "Dinner with Anna"
+          }
+        }
+      },
+      "blind": false,
+      "id": "purpose-dinner-anna-sunday",
+      "lang": "en",
+      "ms": 389,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Dinner with Anna on Sunday",
+      "text": "Dinner with Anna on Sunday"
+    },
+    {
+      "answer": {
+        "durationMinutes": 40,
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "yoga"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "40",
+            "title": "yoga"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "40",
+            "title": "yoga"
+          }
+        }
+      },
+      "blind": false,
+      "id": "purpose-yoga-40-morning",
+      "lang": "en",
+      "ms": 223,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 40 minutes for yoga in the morning",
+      "text": "Find 40 minutes for yoga in the morning"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 20,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-25",
+        "earliestTime": "17:00",
+        "latestTime": "21:00",
+        "title": "call Mum"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "20",
+            "title": "call Mum"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-25",
+            "duration": "20",
+            "title": "call Mum"
+          }
+        }
+      },
+      "blind": false,
+      "id": "purpose-call-mum-this-evening",
+      "lang": "en",
+      "ms": 386,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When can I call Mum for 20 minutes this evening?",
+      "text": "When can I call Mum for 20 minutes this evening?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 180,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "earliestTime": "17:00",
+        "latestTime": "21:00",
+        "title": "writing"
+      },
+      "arms": {
+        "raw": {
+          "failed": [
+            "dates",
+            "bounds"
+          ],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-30..2026-12-06 on 2,3,4,5",
+            "duration": "180",
+            "title": "writing"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "180",
+            "title": "writing"
+          }
+        }
+      },
+      "blind": false,
+      "id": "purpose-writing-afternoons",
+      "lang": "en",
+      "ms": 442,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 3 hours for writing next week in the afternoons",
+      "text": "Find 3 hours for writing next week in the afternoons"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 15,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "standup"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "15",
+            "title": "standup"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "15",
+            "title": "standup"
+          }
+        }
+      },
+      "blind": false,
+      "id": "purpose-standup-15-morning",
+      "lang": "en",
+      "ms": 383,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find a slot for a 15 minute standup tomorrow morning",
+      "text": "Find a slot for a 15 minute standup tomorrow morning"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "Kaffee mit Sarah"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "Kaffee mit Sarah"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "Kaffee mit Sarah"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zweck-kaffee-sarah-vormittag",
+      "lang": "de",
+      "ms": 362,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde Zeit für einen Kaffee mit Sarah morgen Vormittag",
+      "text": "Finde Zeit für einen Kaffee mit Sarah morgen Vormittag"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "earliestTime": "18:00",
+        "latestTime": "21:00",
+        "title": "Abendessen mit Teo"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "Abendessen mit Teo"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–21:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "Abendessen mit Teo"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zweck-abendessen-teo",
+      "lang": "de",
+      "ms": 373,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Abendessen mit Teo diese Woche",
+      "text": "Abendessen mit Teo diese Woche"
+    },
+    {
+      "answer": {
+        "durationMinutes": 40,
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "Yoga"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "40",
+            "title": "Yoga"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "40",
+            "title": "Yoga"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zweck-yoga-vormittags",
+      "lang": "de",
+      "ms": 219,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 40 Minuten Yoga vormittags",
+      "text": "40 Minuten Yoga vormittags"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 180,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "earliestTime": "12:00",
+        "latestTime": "17:00",
+        "title": "Schreiben"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "180",
+            "title": "Schreiben"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "180",
+            "title": "Schreiben"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zweck-schreiben-nachmittags",
+      "lang": "de",
+      "ms": 391,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann passen drei Stunden zum Schreiben nächste Woche nachmittags?",
+      "text": "Wann passen drei Stunden zum Schreiben nächste Woche nachmittags?"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "earliestTime": "11:30",
+        "latestTime": "14:00",
+        "title": "Mittagessen mit Tom"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "Mittagessen mit Tom"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-26..2026-11-26",
+            "duration": "60",
+            "title": "Mittagessen mit Tom"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zweck-mittagessen-tom-morgen",
+      "lang": "de",
+      "ms": 371,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Mittagessen mit Tom morgen?",
+      "text": "Mittagessen mit Tom morgen?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          2,
+          4
+        ],
+        "earliestTime": "09:00",
+        "latestTime": "12:00",
+        "title": "budget review"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "09:00–12:00",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "90",
+            "title": "budget review"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "09:00–12:00",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "90",
+            "title": "budget review"
+          }
+        }
+      },
+      "blind": false,
+      "id": "full-budget-review",
+      "lang": "en",
+      "ms": 426,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 90 minutes for the budget review next week on Tuesday or Thursday between 9 and 12",
+      "text": "Find 90 minutes for the budget review next week on Tuesday or Thursday between 9 and 12"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "earliestTime": "08:00",
+        "latestTime": "12:00",
+        "title": "focus time"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-11-29 on 1,2,3,4,5",
+            "duration": "120",
+            "title": "focus time"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-11-29 on 1,2,3,4,5",
+            "duration": "120",
+            "title": "focus time"
+          }
+        }
+      },
+      "blind": false,
+      "id": "full-focus-weekday-mornings",
+      "lang": "en",
+      "ms": 471,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: I need two hours of focus time this week, weekdays only, in the morning",
+      "text": "I need two hours of focus time this week, weekdays only, in the morning"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "earliestTime": "18:00",
+        "title": "gym"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "gym"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "18:00–",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "gym"
+          }
+        }
+      },
+      "blind": false,
+      "id": "full-gym-weekdays-after-6",
+      "lang": "en",
+      "ms": 247,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 45 minutes for the gym on weekdays after 6pm",
+      "text": "Find 45 minutes for the gym on weekdays after 6pm"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-27",
+        "windowEndDate": "2026-11-27",
+        "earliestTime": "12:00",
+        "latestTime": "17:00",
+        "title": "dentist"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "60",
+            "title": "dentist"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-27..2026-11-27",
+            "duration": "60",
+            "title": "dentist"
+          }
+        }
+      },
+      "blind": false,
+      "id": "full-dentist-day-after-tomorrow",
+      "lang": "en",
+      "ms": 385,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find a free hour the day after tomorrow in the afternoon for the dentist",
+      "text": "Find a free hour the day after tomorrow in the afternoon for the dentist"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          6,
+          7
+        ],
+        "title": "clean the garage"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "60",
+            "title": "clean the garage"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "60",
+            "title": "clean the garage"
+          }
+        }
+      },
+      "blind": false,
+      "id": "full-garage-weekend",
+      "lang": "en",
+      "ms": 284,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find time this weekend to clean the garage",
+      "text": "Find time this weekend to clean the garage"
+    },
+    {
+      "answer": {
+        "durationMinutes": 90,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          2,
+          4
+        ],
+        "earliestTime": "09:00",
+        "latestTime": "12:00",
+        "title": "Budgetplanung"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "09:00–12:00",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "90",
+            "title": "Budgetplanung"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "09:00–12:00",
+            "dates": "2026-11-30..2026-12-06 on 2,4",
+            "duration": "90",
+            "title": "Budgetplanung"
+          }
+        }
+      },
+      "blind": false,
+      "id": "voll-budgetplanung",
+      "lang": "de",
+      "ms": 422,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde 90 Minuten für die Budgetplanung nächste Woche am Dienstag oder Donnerstag zwischen 9 und 12 Uhr",
+      "text": "Finde 90 Minuten für die Budgetplanung nächste Woche am Dienstag oder Donnerstag zwischen 9 und 12 Uhr"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "earliestTime": "11:30",
+        "latestTime": "14:00",
+        "title": "Mittagessen mit Tom"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-30..2026-12-06 on 1,2,3,4,6,7",
+            "duration": "60",
+            "title": "Mittagessen mit Tom"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "11:30–14:00",
+            "dates": "2026-11-30..2026-12-06 on 1,2,3,4,6,7",
+            "duration": "60",
+            "title": "Mittagessen mit Tom"
+          }
+        }
+      },
+      "blind": false,
+      "id": "voll-mittagessen-tom-nicht-freitag",
+      "lang": "de",
+      "ms": 499,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann passt nächste Woche ein einstündiges Mittagessen mit Tom, nur nicht am Freitag?",
+      "text": "Wann passt nächste Woche ein einstündiges Mittagessen mit Tom, nur nicht am Freitag?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-26",
+        "windowEndDate": "2026-11-26",
+        "daysOfWeek": [
+          4
+        ],
+        "earliestTime": "12:00",
+        "latestTime": "17:00",
+        "title": "Friseur"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "60",
+            "title": "Friseur"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "12:00–17:00",
+            "dates": "2026-11-26..2026-11-26 on 4",
+            "duration": "60",
+            "title": "Friseur"
+          }
+        }
+      },
+      "blind": false,
+      "id": "voll-friseur-donnerstag-nachmittag",
+      "lang": "de",
+      "ms": 415,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Gibt es am Donnerstag Nachmittag eine freie Stunde für den Friseur?",
+      "text": "Gibt es am Donnerstag Nachmittag eine freie Stunde für den Friseur?"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "daysOfWeek": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,3,4,5",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,3,4,5",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "when-hour-weekday-but-tuesday",
+      "lang": "en",
+      "ms": 148,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: An hour any weekday but Tuesday",
+      "text": "An hour any weekday but Tuesday"
+    },
+    {
+      "answer": {
+        "durationMinutes": 40,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "40",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "40",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "when-40-free-next-week",
+      "lang": "en",
+      "ms": 242,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Got 40 minutes free next week?",
+      "text": "Got 40 minutes free next week?"
+    },
+    {
+      "answer": {
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "latestTime": "09:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "–09:00",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "–09:00",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "when-open-weekdays-before-9",
+      "lang": "en",
+      "ms": 174,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Anything open on weekdays before 9?",
+      "text": "Anything open on weekdays before 9?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "earliestTime": "17:00",
+        "latestTime": "21:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "when-half-hour-this-week-evenings",
+      "lang": "en",
+      "ms": 358,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Half an hour sometime this week, evenings",
+      "text": "Half an hour sometime this week, evenings"
+    },
+    {
+      "answer": {
+        "durationMinutes": 25,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "25",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "25",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "when-25-not-the-weekend",
+      "lang": "en",
+      "ms": 159,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: 25 minutes, any day but the weekend",
+      "text": "25 minutes, any day but the weekend"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "when-next-free-two-hours",
+      "lang": "en",
+      "ms": 90,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: When's my next free two hours?",
+      "text": "When's my next free two hours?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "wann-halbe-stunde-unter-der-woche",
+      "lang": "de",
+      "ms": 161,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Eine halbe Stunde unter der Woche",
+      "text": "Eine halbe Stunde unter der Woche"
+    },
+    {
+      "answer": {
+        "durationMinutes": 40,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "40",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06",
+            "duration": "40",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "wann-40-minuten-naechste-woche-frei",
+      "lang": "de",
+      "ms": 246,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Hab ich nächste Woche irgendwo 40 Minuten frei?",
+      "text": "Hab ich nächste Woche irgendwo 40 Minuten frei?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,6,7",
+            "duration": "120",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "wann-zwei-stunden-nicht-freitag",
+      "lang": "de",
+      "ms": 176,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Zwei Stunden, egal wann, nur nicht am Freitag",
+      "text": "Zwei Stunden, egal wann, nur nicht am Freitag"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-11-29",
+        "earliestTime": "17:00",
+        "latestTime": "21:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "17:00–21:00",
+            "dates": "2026-11-25..2026-11-29",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "wann-diese-woche-abends-stunde",
+      "lang": "de",
+      "ms": 353,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Wann ist diese Woche abends eine Stunde frei?",
+      "text": "Wann ist diese Woche abends eine Stunde frei?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "earliestTime": "08:00",
+        "latestTime": "12:00"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "08:00–12:00",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "45",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "wann-werktags-vormittags-45",
+      "lang": "de",
+      "ms": 267,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Irgendwann werktags vormittags 45 Minuten",
+      "text": "Irgendwann werktags vormittags 45 Minuten"
+    },
+    {
+      "answer": {
+        "windowStartDate": "2026-11-28",
+        "windowEndDate": "2026-11-29",
+        "daysOfWeek": [
+          6,
+          7
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-28..2026-11-29 on 6,7",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "wann-wochenende-noch-frei",
+      "lang": "de",
+      "ms": 247,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Ist am Wochenende noch was frei?",
+      "text": "Ist am Wochenende noch was frei?"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "title": "Steuererklärung"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "Steuererklärung"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "120",
+            "title": "Steuererklärung"
+          }
+        }
+      },
+      "blind": false,
+      "id": "zwei-wochen-steuer",
+      "lang": "de",
+      "ms": 288,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Zwei Stunden irgendwann in den nächsten zwei Wochen für die Steuererklärung",
+      "text": "Zwei Stunden irgendwann in den nächsten zwei Wochen für die Steuererklärung"
+    },
+    {
+      "answer": {
+        "durationMinutes": 45,
+        "windowStartDate": "2026-11-25",
+        "windowEndDate": "2026-12-08",
+        "title": "call the bank"
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "45",
+            "title": "call the bank"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-08",
+            "duration": "45",
+            "title": "call the bank"
+          }
+        }
+      },
+      "blind": false,
+      "id": "fortnight-call-bank",
+      "lang": "en",
+      "ms": 280,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Find 45 minutes within the next fortnight to call the bank",
+      "text": "Find 45 minutes within the next fortnight to call the bank"
+    },
+    {
+      "answer": {
+        "durationMinutes": 60,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "60",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "60",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "hour-except-weekend",
+      "lang": "en",
+      "ms": 158,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: An hour any day except the weekend",
+      "text": "An hour any day except the weekend"
+    },
+    {
+      "answer": {
+        "durationMinutes": 30,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "arms": {
+        "raw": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "30",
+            "title": "-"
+          }
+        },
+        "rules": {
+          "failed": [],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-25..2026-12-01 on 1,2,3,4,5",
+            "duration": "30",
+            "title": "-"
+          }
+        }
+      },
+      "blind": false,
+      "id": "halbe-stunde-nicht-samstag-sonntag",
+      "lang": "de",
+      "ms": 160,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Finde eine halbe Stunde, egal welcher Tag, nur nicht Samstag oder Sonntag",
+      "text": "Finde eine halbe Stunde, egal welcher Tag, nur nicht Samstag oder Sonntag"
+    },
+    {
+      "answer": {
+        "durationMinutes": 120,
+        "windowStartDate": "2026-11-30",
+        "windowEndDate": "2026-12-06",
+        "daysOfWeek": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "title": "next week"
+      },
+      "arms": {
+        "raw": {
+          "failed": [
+            "title"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 1,3,5,6,7",
+            "duration": "120",
+            "title": "next week"
+          }
+        },
+        "rules": {
+          "failed": [
+            "title"
+          ],
+          "got": {
+            "bounds": "-",
+            "dates": "2026-11-30..2026-12-06 on 1,3,5,6,7",
+            "duration": "120",
+            "title": "next week"
+          }
+        }
+      },
+      "blind": false,
+      "id": "next-week-but-tuesday-thursday",
+      "lang": "en",
+      "ms": 362,
+      "prompt": "Free time as JSON.\nDays: Wed 2026-11-25 (today), Thu 2026-11-26, Fri 2026-11-27, Sat 2026-11-28, Sun 2026-11-29, Mon 2026-11-30, Tue 2026-12-01, Wed 2026-12-02, Thu 2026-12-03, Fri 2026-12-04, Sat 2026-12-05, Sun 2026-12-06, Mon 2026-12-07, Tue 2026-12-08\nPhrase: Two hours next week, any day but Tuesday and Thursday",
+      "text": "Two hours next week, any day but Tuesday and Thursday"
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": false
+        },
+        "rules": {
+          "ok": false
+        }
+      }
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": true
+        },
+        "rules": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "blind": true,
+      "arms": {
+        "raw": {
+          "ok": false
+        },
+        "rules": {
+          "ok": false
+        }
+      }
+    }
+  ],
+  "floor": {
+    "raw": 0,
+    "rules": 43
+  },
+  "pipeline": "tuned",
+  "provider": "openai:v7",
+  "score": {
+    "raw": {
+      "cases": 141,
+      "fields": {
+        "duration": 149,
+        "dates": 143,
+        "bounds": 147,
+        "title": 148
+      }
+    },
+    "rules": {
+      "cases": 142,
+      "fields": {
+        "duration": 149,
+        "dates": 144,
+        "bounds": 148,
+        "title": 148
+      }
+    },
+    "total": 149
+  },
+  "settings": "http://127.0.0.1:8090/v1; tuned prompt v6",
+  "sha": "4b92cfce-dirty",
+  "timeZone": "Europe/Vienna",
+  "today": "2026-11-25",
+  "when": "2026-12-10T08:10:05.605Z"
+}

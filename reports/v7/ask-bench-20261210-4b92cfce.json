@@ -1,0 +1,2193 @@
+{
+  "cases": [
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "lunch sarah"
+      },
+      "answer": {
+        "words": "lunch Sarah",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-lunch-sarah",
+      "lang": "en",
+      "ms": 117,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last have lunch with Sarah?",
+      "text": "When did I last have lunch with Sarah?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "dentist"
+      },
+      "answer": {
+        "words": "dentist",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-dentist",
+      "lang": "en",
+      "ms": 84,
+      "prompt": "Calendar question as JSON.\nQuestion: When was I last at the dentist?",
+      "text": "When was I last at the dentist?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "swimming"
+      },
+      "answer": {
+        "words": "swimming",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-swimming",
+      "lang": "en",
+      "ms": 79,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last go swimming?",
+      "text": "When did I last go swimming?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "haircut"
+      },
+      "answer": {
+        "words": "haircut",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-haircut",
+      "lang": "en",
+      "ms": 78,
+      "prompt": "Calendar question as JSON.\nQuestion: when was my last haircut",
+      "text": "when was my last haircut"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "mom visit"
+      },
+      "answer": {
+        "words": "visit Mom",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-mom",
+      "lang": "en",
+      "ms": 78,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last visit Mom?",
+      "text": "When did I last visit Mom?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "call tom"
+      },
+      "answer": {
+        "words": "call Tom",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-call-tom",
+      "lang": "en",
+      "ms": 76,
+      "prompt": "Calendar question as JSON.\nQuestion: last time I had a call with Tom?",
+      "text": "last time I had a call with Tom?"
+    },
+    {
+      "failed": [
+        "words"
+      ],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "pay rent the"
+      },
+      "answer": {
+        "words": "pay the rent",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-rent",
+      "lang": "en",
+      "ms": 82,
+      "prompt": "Calendar question as JSON.\nQuestion: When did I last pay the rent?",
+      "text": "When did I last pay the rent?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "bella vet visit"
+      },
+      "answer": {
+        "words": "vet visit Bella",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-latest-vet-bella",
+      "lang": "en",
+      "ms": 82,
+      "prompt": "Calendar question as JSON.\nQuestion: Last vet visit for Bella?",
+      "text": "Last vet visit for Bella?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "dentist"
+      },
+      "answer": {
+        "words": "dentist",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "en-next-dentist",
+      "lang": "en",
+      "ms": 78,
+      "prompt": "Calendar question as JSON.\nQuestion: When is my next dentist appointment?",
+      "text": "When is my next dentist appointment?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "lunch sam"
+      },
+      "answer": {
+        "words": "lunch Sam",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "en-next-lunch-sam",
+      "lang": "en",
+      "ms": 81,
+      "prompt": "Calendar question as JSON.\nQuestion: When is my next lunch with Sam?",
+      "text": "When is my next lunch with Sam?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "flight"
+      },
+      "answer": {
+        "words": "flight",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "en-next-flight",
+      "lang": "en",
+      "ms": 75,
+      "prompt": "Calendar question as JSON.\nQuestion: When's my next flight?",
+      "text": "When's my next flight?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "event",
+        "words": "board"
+      },
+      "answer": {
+        "words": "board",
+        "kind": "event",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "en-next-board",
+      "lang": "en",
+      "ms": 98,
+      "prompt": "Calendar question as JSON.\nQuestion: next board meeting?",
+      "text": "next board meeting?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "emma piano"
+      },
+      "answer": {
+        "words": "Emma piano",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "en-next-piano-emma",
+      "lang": "en",
+      "ms": 80,
+      "prompt": "Calendar question as JSON.\nQuestion: When does Emma have piano next?",
+      "text": "When does Emma have piano next?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "evening parents school"
+      },
+      "answer": {
+        "words": "parents' evening school",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "en-next-parents-evening",
+      "lang": "en",
+      "ms": 91,
+      "prompt": "Calendar question as JSON.\nQuestion: When is the next parents' evening at school?",
+      "text": "When is the next parents' evening at school?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "-",
+        "words": "gym"
+      },
+      "answer": {
+        "words": "gym",
+        "when": "this year",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-count-gym-year",
+      "lang": "en",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nQuestion: How often did I go to the gym this year?",
+      "text": "How often did I go to the gym this year?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-10-01..2026-10-31",
+        "kind": "-",
+        "words": "tennis"
+      },
+      "answer": {
+        "words": "tennis",
+        "when": "last month",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-count-tennis-month",
+      "lang": "en",
+      "ms": 104,
+      "prompt": "Calendar question as JSON.\nQuestion: How many times did I play tennis last month?",
+      "text": "How many times did I play tennis last month?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-10-01..2026-10-31",
+        "kind": "-",
+        "words": "anna lunches"
+      },
+      "answer": {
+        "words": "lunches Anna",
+        "when": "in October",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-count-lunch-anna-october",
+      "lang": "en",
+      "ms": 113,
+      "prompt": "Calendar question as JSON.\nQuestion: How many lunches did I have with Anna in October?",
+      "text": "How many lunches did I have with Anna in October?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-11-23..2026-11-29",
+        "kind": "-",
+        "words": "standups"
+      },
+      "answer": {
+        "words": "standups",
+        "when": "this week",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-count-standups-week",
+      "lang": "en",
+      "ms": 102,
+      "prompt": "Calendar question as JSON.\nQuestion: how many standups this week",
+      "text": "how many standups this week"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-08-26..2026-11-25",
+        "kind": "-",
+        "words": "running"
+      },
+      "answer": {
+        "words": "running",
+        "when": "the past 3 months",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-count-running-3-months",
+      "lang": "en",
+      "ms": 110,
+      "prompt": "Calendar question as JSON.\nQuestion: How often have I been running in the past 3 months?",
+      "text": "How often have I been running in the past 3 months?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "event",
+        "words": "jonas"
+      },
+      "answer": {
+        "words": "Jonas",
+        "kind": "event",
+        "when": "this year",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-count-meetings-jonas-year",
+      "lang": "en",
+      "ms": 122,
+      "prompt": "Calendar question as JSON.\nQuestion: How many meetings did I have with Jonas this year?",
+      "text": "How many meetings did I have with Jonas this year?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-10-01..2026-10-31",
+        "kind": "task",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "task",
+        "when": "last month",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-count-todos-last-month",
+      "lang": "en",
+      "ms": 95,
+      "prompt": "Calendar question as JSON.\nQuestion: How many to-dos did I have last month?",
+      "text": "How many to-dos did I have last month?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-30..2026-12-06",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "next week",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-next-week",
+      "lang": "en",
+      "ms": 74,
+      "prompt": "Calendar question as JSON.\nQuestion: What's on next week?",
+      "text": "What's on next week?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-26..2026-11-26",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "tomorrow",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-tomorrow",
+      "lang": "en",
+      "ms": 76,
+      "prompt": "Calendar question as JSON.\nQuestion: What do I have tomorrow?",
+      "text": "What do I have tomorrow?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-26..2026-11-26",
+        "kind": "-",
+        "words": "anna"
+      },
+      "answer": {
+        "words": "Anna",
+        "when": "tomorrow",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-anna-tomorrow",
+      "lang": "en",
+      "ms": 96,
+      "prompt": "Calendar question as JSON.\nQuestion: Am I seeing Anna tomorrow?",
+      "text": "Am I seeing Anna tomorrow?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-03-01..2026-03-31",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "in March",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-march",
+      "lang": "en",
+      "ms": 80,
+      "prompt": "Calendar question as JSON.\nQuestion: Show me everything in March",
+      "text": "Show me everything in March"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2025-01-01..2025-12-31",
+        "kind": "-",
+        "words": "trips vienna"
+      },
+      "answer": {
+        "words": "trips Vienna",
+        "when": "last year",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-vienna-last-year",
+      "lang": "en",
+      "ms": 108,
+      "prompt": "Calendar question as JSON.\nQuestion: Which trips to Vienna did I take last year?",
+      "text": "Which trips to Vienna did I take last year?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-24..2026-11-24",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "yesterday",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-yesterday",
+      "lang": "en",
+      "ms": 76,
+      "prompt": "Calendar question as JSON.\nQuestion: what happened yesterday",
+      "text": "what happened yesterday"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-20..2026-11-20",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "last Friday",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-last-friday",
+      "lang": "en",
+      "ms": 76,
+      "prompt": "Calendar question as JSON.\nQuestion: What did I do last Friday?",
+      "text": "What did I do last Friday?"
+    },
+    {
+      "failed": [
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-01-01..2026-03-31",
+        "kind": "event",
+        "words": "doctor"
+      },
+      "answer": {
+        "words": "doctor",
+        "kind": "event",
+        "from": "January",
+        "to": "March",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-doctor-span",
+      "lang": "en",
+      "ms": 134,
+      "prompt": "Calendar question as JSON.\nQuestion: Show me all doctor visits between January and March",
+      "text": "Show me all doctor visits between January and March"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2025-01-01..2025-12-31",
+        "kind": "-",
+        "words": "concerts"
+      },
+      "answer": {
+        "words": "concerts",
+        "when": "last year",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-concerts-last-year",
+      "lang": "en",
+      "ms": 105,
+      "prompt": "Calendar question as JSON.\nQuestion: Which concerts did I go to last year?",
+      "text": "Which concerts did I go to last year?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-16..2026-11-22",
+        "kind": "-",
+        "words": "yoga"
+      },
+      "answer": {
+        "words": "yoga",
+        "when": "last week",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-yoga-last-week",
+      "lang": "en",
+      "ms": 103,
+      "prompt": "Calendar question as JSON.\nQuestion: Show me my yoga classes from last week",
+      "text": "Show me my yoga classes from last week"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "Work",
+        "days": "2026-11-26..2026-11-26",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "calendar": "work",
+        "when": "tomorrow",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-calendar-work-tomorrow",
+      "lang": "en",
+      "ms": 100,
+      "prompt": "Calendar question as JSON.\nQuestion: What's on my work calendar tomorrow?",
+      "text": "What's on my work calendar tomorrow?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "Family",
+        "days": "2026-11-30..2026-12-06",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "calendar": "family",
+        "when": "next week",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-calendar-family-next-week",
+      "lang": "en",
+      "ms": 99,
+      "prompt": "Calendar question as JSON.\nQuestion: What's on the family calendar next week?",
+      "text": "What's on the family calendar next week?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "Football club",
+        "days": "-",
+        "kind": "-",
+        "words": "game"
+      },
+      "answer": {
+        "words": "game",
+        "calendar": "football club",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "en-calendar-football-game",
+      "lang": "en",
+      "ms": 100,
+      "prompt": "Calendar question as JSON.\nQuestion: When is the next game on the football club calendar?",
+      "text": "When is the next game on the football club calendar?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "Groceries",
+        "days": "-",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "calendar": "groceries",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-list-groceries",
+      "lang": "en",
+      "ms": 82,
+      "prompt": "Calendar question as JSON.\nQuestion: What's still on my groceries list?",
+      "text": "What's still on my groceries list?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-23..2026-11-29",
+        "kind": "task",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "task",
+        "when": "this week",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-kind-todos-this-week",
+      "lang": "en",
+      "ms": 97,
+      "prompt": "Calendar question as JSON.\nQuestion: Which to-dos are due this week?",
+      "text": "Which to-dos are due this week?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-26..2026-11-26",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "when": "tomorrow",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-kind-appointments-tomorrow",
+      "lang": "en",
+      "ms": 98,
+      "prompt": "Calendar question as JSON.\nQuestion: Do I have any appointments tomorrow?",
+      "text": "Do I have any appointments tomorrow?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "zahnarzt"
+      },
+      "answer": {
+        "words": "Zahnarzt",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "de-latest-zahnarzt",
+      "lang": "de",
+      "ms": 84,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war ich zuletzt beim Zahnarzt?",
+      "text": "Wann war ich zuletzt beim Zahnarzt?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "oma"
+      },
+      "answer": {
+        "words": "Oma",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "de-latest-oma",
+      "lang": "de",
+      "ms": 79,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann habe ich Oma das letzte Mal besucht?",
+      "text": "Wann habe ich Oma das letzte Mal besucht?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "friseur"
+      },
+      "answer": {
+        "words": "friseur",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "de-latest-friseur",
+      "lang": "de",
+      "ms": 79,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war mein letzter Friseurtermin?",
+      "text": "Wann war mein letzter Friseurtermin?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "laufen"
+      },
+      "answer": {
+        "words": "laufen",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "de-latest-laufen",
+      "lang": "de",
+      "ms": 73,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war ich das letzte Mal laufen?",
+      "text": "Wann war ich das letzte Mal laufen?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "essen lisa"
+      },
+      "answer": {
+        "words": "Lisa essen",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "de-latest-essen-lisa",
+      "lang": "de",
+      "ms": 80,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann war ich zuletzt mit Lisa essen?",
+      "text": "Wann war ich zuletzt mit Lisa essen?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "steuer"
+      },
+      "answer": {
+        "words": "Steuer",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "de-latest-steuer",
+      "lang": "de",
+      "ms": 81,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann habe ich zuletzt die Steuer gemacht?",
+      "text": "Wann habe ich zuletzt die Steuer gemacht?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "elternabend"
+      },
+      "answer": {
+        "words": "Elternabend",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "de-next-elternabend",
+      "lang": "de",
+      "ms": 85,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann ist der nächste Elternabend?",
+      "text": "Wann ist der nächste Elternabend?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "training"
+      },
+      "answer": {
+        "words": "Training",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "de-next-training",
+      "lang": "de",
+      "ms": 74,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann habe ich das nächste Mal Training?",
+      "text": "Wann habe ich das nächste Mal Training?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "flug"
+      },
+      "answer": {
+        "words": "flug",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "de-next-flug",
+      "lang": "de",
+      "ms": 73,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann geht mein nächster Flug?",
+      "text": "Wann geht mein nächster Flug?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "physiotermin"
+      },
+      "answer": {
+        "words": "Physiotermin",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "de-next-physio",
+      "lang": "de",
+      "ms": 86,
+      "prompt": "Calendar question as JSON.\nQuestion: Nächster Physiotermin?",
+      "text": "Nächster Physiotermin?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "fixe jour markus"
+      },
+      "answer": {
+        "words": "Jour fixe Markus",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "de-next-jour-fixe",
+      "lang": "de",
+      "ms": 86,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann ist der nächste Jour fixe mit Markus?",
+      "text": "Wann ist der nächste Jour fixe mit Markus?"
+    },
+    {
+      "failed": [
+        "words"
+      ],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "max"
+      },
+      "answer": {
+        "words": "Max",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "de-next-fussballspiel-max",
+      "lang": "de",
+      "ms": 73,
+      "prompt": "Calendar question as JSON.\nQuestion: Wann ist das nächste Fußballspiel von Max?",
+      "text": "Wann ist das nächste Fußballspiel von Max?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "-",
+        "words": "schwimmen"
+      },
+      "answer": {
+        "words": "schwimmen",
+        "when": "dieses Jahr",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-count-schwimmen-jahr",
+      "lang": "de",
+      "ms": 119,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft war ich dieses Jahr schwimmen?",
+      "text": "Wie oft war ich dieses Jahr schwimmen?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "-",
+        "words": "zahnarzt"
+      },
+      "answer": {
+        "words": "Zahnarzt",
+        "when": "heuer",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-count-zahnarzt-heuer",
+      "lang": "de",
+      "ms": 113,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft war ich heuer beim Zahnarzt?",
+      "text": "Wie oft war ich heuer beim Zahnarzt?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-11-16..2026-11-22",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "when": "letzte Woche",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-count-meetings-letzte-woche",
+      "lang": "de",
+      "ms": 108,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie viele Meetings hatte ich letzte Woche?",
+      "text": "Wie viele Meetings hatte ich letzte Woche?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-10-01..2026-10-31",
+        "kind": "-",
+        "words": "tennis"
+      },
+      "answer": {
+        "words": "Tennis",
+        "when": "letzten Monat",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-count-tennis-monat",
+      "lang": "de",
+      "ms": 112,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft habe ich letzten Monat Tennis gespielt?",
+      "text": "Wie oft habe ich letzten Monat Tennis gespielt?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-08-26..2026-11-25",
+        "kind": "-",
+        "words": "yoga"
+      },
+      "answer": {
+        "words": "Yoga",
+        "when": "in den letzten 3 Monaten",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-count-yoga-3-monate",
+      "lang": "de",
+      "ms": 129,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie oft war ich in den letzten 3 Monaten beim Yoga?",
+      "text": "Wie oft war ich in den letzten 3 Monaten beim Yoga?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-10-01..2026-10-31",
+        "kind": "task",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "task",
+        "when": "letzten Monat",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-count-todos-monat",
+      "lang": "de",
+      "ms": 111,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie viele To-dos hatte ich letzten Monat?",
+      "text": "Wie viele To-dos hatte ich letzten Monat?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-26..2026-11-26",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "morgen",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-morgen",
+      "lang": "de",
+      "ms": 81,
+      "prompt": "Calendar question as JSON.\nQuestion: Was steht morgen an?",
+      "text": "Was steht morgen an?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-30..2026-12-06",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "nächste Woche",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-naechste-woche",
+      "lang": "de",
+      "ms": 96,
+      "prompt": "Calendar question as JSON.\nQuestion: Was habe ich nächste Woche vor?",
+      "text": "Was habe ich nächste Woche vor?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-24..2026-11-24",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "gestern",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-gestern",
+      "lang": "de",
+      "ms": 85,
+      "prompt": "Calendar question as JSON.\nQuestion: Was war gestern los?",
+      "text": "Was war gestern los?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-03-01..2026-03-31",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "when": "im März",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-maerz",
+      "lang": "de",
+      "ms": 108,
+      "prompt": "Calendar question as JSON.\nQuestion: Zeig mir alle Termine im März",
+      "text": "Zeig mir alle Termine im März"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-27..2026-11-27",
+        "kind": "-",
+        "words": "anna"
+      },
+      "answer": {
+        "words": "Anna",
+        "when": "übermorgen",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-anna-uebermorgen",
+      "lang": "de",
+      "ms": 112,
+      "prompt": "Calendar question as JSON.\nQuestion: Treffe ich übermorgen Anna?",
+      "text": "Treffe ich übermorgen Anna?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-20..2026-11-20",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "letzten Freitag",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-letzten-freitag",
+      "lang": "de",
+      "ms": 90,
+      "prompt": "Calendar question as JSON.\nQuestion: Was hatte ich letzten Freitag?",
+      "text": "Was hatte ich letzten Freitag?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2025-01-01..2025-12-31",
+        "kind": "-",
+        "words": "konzerten"
+      },
+      "answer": {
+        "words": "Konzerten",
+        "when": "letztes Jahr",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-konzerte-letztes-jahr",
+      "lang": "de",
+      "ms": 117,
+      "prompt": "Calendar question as JSON.\nQuestion: Bei welchen Konzerten war ich letztes Jahr?",
+      "text": "Bei welchen Konzerten war ich letztes Jahr?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-01-01..2026-03-31",
+        "kind": "event",
+        "words": "arzt"
+      },
+      "answer": {
+        "words": "Arzt",
+        "kind": "event",
+        "from": "Jänner",
+        "to": "März",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-arzt-span",
+      "lang": "de",
+      "ms": 167,
+      "prompt": "Calendar question as JSON.\nQuestion: Zeig mir alle Arzttermine zwischen Jänner und März",
+      "text": "Zeig mir alle Arzttermine zwischen Jänner und März"
+    },
+    {
+      "failed": [
+        "kind"
+      ],
+      "got": {
+        "answer": "list",
+        "calendar": "Arbeit",
+        "days": "2026-11-26..2026-11-26",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "calendar": "Arbeit",
+        "kind": "event",
+        "when": "morgen",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-calendar-arbeit-morgen",
+      "lang": "de",
+      "ms": 131,
+      "prompt": "Calendar question as JSON.\nQuestion: Was steht morgen im Arbeitskalender?",
+      "text": "Was steht morgen im Arbeitskalender?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "Familie",
+        "days": "2026-11-30..2026-12-06",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "calendar": "familien",
+        "when": "nächste Woche",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-calendar-familie-woche",
+      "lang": "de",
+      "ms": 120,
+      "prompt": "Calendar question as JSON.\nQuestion: Was ist nächste Woche im Familienkalender?",
+      "text": "Was ist nächste Woche im Familienkalender?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "Einkauf",
+        "days": "-",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "calendar": "einkauf",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-list-einkauf",
+      "lang": "de",
+      "ms": 91,
+      "prompt": "Calendar question as JSON.\nQuestion: Was steht noch auf der Einkaufsliste?",
+      "text": "Was steht noch auf der Einkaufsliste?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-23..2026-11-29",
+        "kind": "task",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "task",
+        "when": "diese Woche",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-kind-aufgaben-woche",
+      "lang": "de",
+      "ms": 111,
+      "prompt": "Calendar question as JSON.\nQuestion: Welche Aufgaben sind diese Woche fällig?",
+      "text": "Welche Aufgaben sind diese Woche fällig?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-26..2026-11-26",
+        "kind": "event",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "event",
+        "when": "morgen",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-kind-termine-morgen",
+      "lang": "de",
+      "ms": 108,
+      "prompt": "Calendar question as JSON.\nQuestion: Habe ich morgen Termine?",
+      "text": "Habe ich morgen Termine?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-nothing-thanks",
+      "lang": "en",
+      "ms": 68,
+      "prompt": "Calendar question as JSON.\nQuestion: Thanks, that's all",
+      "text": "Thanks, that's all"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-nothing-weather",
+      "lang": "en",
+      "ms": 69,
+      "prompt": "Calendar question as JSON.\nQuestion: What's the weather like tomorrow?",
+      "text": "What's the weather like tomorrow?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-nothing-joke",
+      "lang": "en",
+      "ms": 69,
+      "prompt": "Calendar question as JSON.\nQuestion: Tell me a joke",
+      "text": "Tell me a joke"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-nothing-danke",
+      "lang": "de",
+      "ms": 68,
+      "prompt": "Calendar question as JSON.\nQuestion: Danke dir!",
+      "text": "Danke dir!"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-nothing-uhrzeit",
+      "lang": "de",
+      "ms": 68,
+      "prompt": "Calendar question as JSON.\nQuestion: Wie spät ist es?",
+      "text": "Wie spät ist es?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-nothing-hallo",
+      "lang": "de",
+      "ms": 69,
+      "prompt": "Calendar question as JSON.\nQuestion: Hallo, wie geht's?",
+      "text": "Hallo, wie geht's?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "-",
+        "words": "lunch sarah"
+      },
+      "answer": {
+        "words": "lunch sarah",
+        "when": "this year",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-follow-lunch-sarah-year",
+      "lang": "en",
+      "ms": 128,
+      "prompt": "Calendar question as JSON.\nAsked before: When did I last have lunch with Sarah?\nPlan: {\"words\":\"lunch sarah\",\"answer\":\"latest\"}\nNow: And how often this year?",
+      "text": "And how often this year?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "dentist"
+      },
+      "answer": {
+        "words": "dentist",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-follow-dentist-last",
+      "lang": "en",
+      "ms": 87,
+      "prompt": "Calendar question as JSON.\nAsked before: When is my next dentist appointment?\nPlan: {\"words\":\"dentist\",\"answer\":\"next\"}\nNow: and the last one?",
+      "text": "and the last one?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "latest",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "anna"
+      },
+      "answer": {
+        "words": "anna",
+        "answer": "latest"
+      },
+      "blind": false,
+      "id": "en-follow-anna-where",
+      "lang": "en",
+      "ms": 81,
+      "prompt": "Calendar question as JSON.\nAsked before: When did I last see Anna?\nPlan: {\"words\":\"anna\",\"answer\":\"latest\"}\nNow: Where was that?",
+      "text": "Where was that?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-11-01..2026-11-30",
+        "kind": "-",
+        "words": "swimming"
+      },
+      "answer": {
+        "words": "swimming",
+        "when": "this month",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-follow-swimming-this-month",
+      "lang": "en",
+      "ms": 116,
+      "prompt": "Calendar question as JSON.\nAsked before: How many times did I go swimming last month?\nPlan: {\"words\":\"swimming\",\"when\":\"last month\",\"answer\":\"count\"}\nNow: And this month?",
+      "text": "And this month?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "Work",
+        "days": "2026-11-30..2026-12-06",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "calendar": "work",
+        "when": "next week",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-follow-next-week-work",
+      "lang": "en",
+      "ms": 109,
+      "prompt": "Calendar question as JSON.\nAsked before: What's on next week?\nPlan: {\"when\":\"next week\",\"answer\":\"list\"}\nNow: only the work ones",
+      "text": "only the work ones"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-30..2026-12-06",
+        "kind": "task",
+        "words": "-"
+      },
+      "answer": {
+        "kind": "task",
+        "when": "next week",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-follow-todos-next-week",
+      "lang": "en",
+      "ms": 109,
+      "prompt": "Calendar question as JSON.\nAsked before: Show me my to-dos for this week\nPlan: {\"kind\":\"task\",\"when\":\"this week\",\"answer\":\"list\"}\nNow: what about next week?",
+      "text": "what about next week?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-11-01..2026-11-30",
+        "kind": "-",
+        "words": "football training"
+      },
+      "answer": {
+        "words": "football training",
+        "when": "in November",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "en-follow-football-november",
+      "lang": "en",
+      "ms": 114,
+      "prompt": "Calendar question as JSON.\nAsked before: When is the next football training?\nPlan: {\"words\":\"football training\",\"answer\":\"next\"}\nNow: how many were there in November?",
+      "text": "how many were there in November?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "next",
+        "calendar": "-",
+        "days": "-",
+        "kind": "-",
+        "words": "zahnarzt"
+      },
+      "answer": {
+        "words": "zahnarzt",
+        "answer": "next"
+      },
+      "blind": false,
+      "id": "de-follow-zahnarzt-naechster",
+      "lang": "de",
+      "ms": 92,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann war ich zuletzt beim Zahnarzt?\nPlan: {\"words\":\"zahnarzt\",\"answer\":\"latest\"}\nNow: Und wann ist der nächste Termin?",
+      "text": "Und wann ist der nächste Termin?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-10-01..2026-10-31",
+        "kind": "-",
+        "words": "training"
+      },
+      "answer": {
+        "words": "training",
+        "when": "letzten Monat",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-follow-training-monat",
+      "lang": "de",
+      "ms": 113,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann habe ich das nächste Mal Training?\nPlan: {\"words\":\"training\",\"answer\":\"next\"}\nNow: Und wie oft war ich letzten Monat?",
+      "text": "Und wie oft war ich letzten Monat?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "-",
+        "words": "lena meeting"
+      },
+      "answer": {
+        "words": "meeting Lena",
+        "when": "dieses Jahr",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-follow-jonas-lena",
+      "lang": "de",
+      "ms": 124,
+      "prompt": "Calendar question as JSON.\nAsked before: Wie oft hatte ich dieses Jahr ein Meeting mit Jonas?\nPlan: {\"words\":\"meeting jonas\",\"when\":\"dieses Jahr\",\"answer\":\"count\"}\nNow: Und mit Lena?",
+      "text": "Und mit Lena?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-11-27..2026-11-27",
+        "kind": "-",
+        "words": "-"
+      },
+      "answer": {
+        "when": "übermorgen",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "de-follow-morgen-uebermorgen",
+      "lang": "de",
+      "ms": 92,
+      "prompt": "Calendar question as JSON.\nAsked before: Was steht morgen an?\nPlan: {\"when\":\"morgen\",\"answer\":\"list\"}\nNow: Und übermorgen?",
+      "text": "Und übermorgen?"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-follow-friseur-danke",
+      "lang": "de",
+      "ms": 69,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann ist mein nächster Termin beim Friseur?\nPlan: {\"words\":\"friseur\",\"answer\":\"next\"}\nNow: Danke!",
+      "text": "Danke!"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: new",
+        "words": "act: new",
+        "days": "act: new",
+        "calendar": "act: new",
+        "kind": "act: new"
+      },
+      "answer": {
+        "act": "new"
+      },
+      "blind": false,
+      "id": "en-act-new-dentist-six-months",
+      "lang": "en",
+      "ms": 61,
+      "prompt": "Calendar question as JSON.\nAsked before: When is my next dentist appointment?\nPlan: {\"words\":\"dentist\",\"answer\":\"next\"}\nNow: Plan another one six months later",
+      "text": "Plan another one six months later"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: new",
+        "words": "act: new",
+        "days": "act: new",
+        "calendar": "act: new",
+        "kind": "act: new"
+      },
+      "answer": {
+        "act": "new"
+      },
+      "blind": false,
+      "id": "en-act-new-lunch-again-friday",
+      "lang": "en",
+      "ms": 58,
+      "prompt": "Calendar question as JSON.\nAsked before: When did I last have lunch with Sarah?\nPlan: {\"words\":\"lunch sarah\",\"answer\":\"latest\"}\nNow: Let's do that again next Friday",
+      "text": "Let's do that again next Friday"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: new",
+        "words": "act: new",
+        "days": "act: new",
+        "calendar": "act: new",
+        "kind": "act: new"
+      },
+      "answer": {
+        "act": "new"
+      },
+      "blind": false,
+      "id": "en-act-new-swimming-saturday",
+      "lang": "en",
+      "ms": 56,
+      "prompt": "Calendar question as JSON.\nAsked before: When did I last go swimming?\nPlan: {\"words\":\"swimming\",\"answer\":\"latest\"}\nNow: book the same for Saturday morning",
+      "text": "book the same for Saturday morning"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: new",
+        "words": "act: new",
+        "days": "act: new",
+        "calendar": "act: new",
+        "kind": "act: new"
+      },
+      "answer": {
+        "act": "new"
+      },
+      "blind": false,
+      "id": "en-act-new-football-week-after",
+      "lang": "en",
+      "ms": 60,
+      "prompt": "Calendar question as JSON.\nAsked before: When is the next football training?\nPlan: {\"words\":\"football training\",\"answer\":\"next\"}\nNow: add one more the week after",
+      "text": "add one more the week after"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: change",
+        "words": "act: change",
+        "days": "act: change",
+        "calendar": "act: change",
+        "kind": "act: change"
+      },
+      "answer": {
+        "act": "change"
+      },
+      "blind": false,
+      "id": "en-act-change-football-thursday",
+      "lang": "en",
+      "ms": 54,
+      "prompt": "Calendar question as JSON.\nAsked before: When is the next football training?\nPlan: {\"words\":\"football training\",\"answer\":\"next\"}\nNow: Move it to Thursday at 6",
+      "text": "Move it to Thursday at 6"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: change",
+        "words": "act: change",
+        "days": "act: change",
+        "calendar": "act: change",
+        "kind": "act: change"
+      },
+      "answer": {
+        "act": "change"
+      },
+      "blind": false,
+      "id": "en-act-change-haircut-hour-later",
+      "lang": "en",
+      "ms": 54,
+      "prompt": "Calendar question as JSON.\nAsked before: When is my next haircut?\nPlan: {\"words\":\"haircut\",\"answer\":\"next\"}\nNow: push it back an hour",
+      "text": "push it back an hour"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: change",
+        "words": "act: change",
+        "days": "act: change",
+        "calendar": "act: change",
+        "kind": "act: change"
+      },
+      "answer": {
+        "act": "change"
+      },
+      "blind": false,
+      "id": "en-act-change-dentist-longer",
+      "lang": "en",
+      "ms": 57,
+      "prompt": "Calendar question as JSON.\nAsked before: When is my next dentist appointment?\nPlan: {\"words\":\"dentist\",\"answer\":\"next\"}\nNow: can you make it 30 minutes longer",
+      "text": "can you make it 30 minutes longer"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "en-act-not-delete",
+      "lang": "en",
+      "ms": 65,
+      "prompt": "Calendar question as JSON.\nAsked before: When is my next dentist appointment?\nPlan: {\"words\":\"dentist\",\"answer\":\"next\"}\nNow: Delete it",
+      "text": "Delete it"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "a plan",
+        "words": "a plan",
+        "days": "a plan",
+        "calendar": "a plan",
+        "kind": "a plan"
+      },
+      "answer": {
+        "kind": "task",
+        "when": "this week",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-act-not-mark-done",
+      "lang": "en",
+      "ms": 108,
+      "prompt": "Calendar question as JSON.\nAsked before: Show me my to-dos for this week\nPlan: {\"kind\":\"task\",\"when\":\"this week\",\"answer\":\"list\"}\nNow: mark the first one as done",
+      "text": "mark the first one as done"
+    },
+    {
+      "failed": [
+        "answer",
+        "words",
+        "days",
+        "calendar",
+        "kind"
+      ],
+      "got": {
+        "answer": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "words": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "days": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "calendar": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name.",
+        "kind": "refused: Couldn't tell which days you mean — try “this year”, “last month” or a month's name."
+      },
+      "answer": {
+        "words": "dentist",
+        "when": "next Friday",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-act-not-first-question",
+      "lang": "en",
+      "ms": 113,
+      "prompt": "Calendar question as JSON.\nQuestion: Plan a dentist appointment for next Friday",
+      "text": "Plan a dentist appointment for next Friday"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "list",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "-",
+        "words": "dentist"
+      },
+      "answer": {
+        "words": "dentist",
+        "when": "this year",
+        "answer": "list"
+      },
+      "blind": false,
+      "id": "en-act-still-a-question",
+      "lang": "en",
+      "ms": 111,
+      "prompt": "Calendar question as JSON.\nAsked before: When is my next dentist appointment?\nPlan: {\"words\":\"dentist\",\"answer\":\"next\"}\nNow: list them all for this year",
+      "text": "list them all for this year"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: new",
+        "words": "act: new",
+        "days": "act: new",
+        "calendar": "act: new",
+        "kind": "act: new"
+      },
+      "answer": {
+        "act": "new"
+      },
+      "blind": false,
+      "id": "de-act-new-zahnarzt-sechs-monate",
+      "lang": "de",
+      "ms": 60,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann war ich zuletzt beim Zahnarzt?\nPlan: {\"words\":\"zahnarzt\",\"answer\":\"latest\"}\nNow: Mach mir den nächsten Termin in sechs Monaten",
+      "text": "Mach mir den nächsten Termin in sechs Monaten"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: new",
+        "words": "act: new",
+        "days": "act: new",
+        "calendar": "act: new",
+        "kind": "act: new"
+      },
+      "answer": {
+        "act": "new"
+      },
+      "blind": false,
+      "id": "de-act-new-friseur-nochmal",
+      "lang": "de",
+      "ms": 57,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann ist mein nächster Termin beim Friseur?\nPlan: {\"words\":\"friseur\",\"answer\":\"next\"}\nNow: Trag das Gleiche nochmal für Jänner ein",
+      "text": "Trag das Gleiche nochmal für Jänner ein"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: new",
+        "words": "act: new",
+        "days": "act: new",
+        "calendar": "act: new",
+        "kind": "act: new"
+      },
+      "answer": {
+        "act": "new"
+      },
+      "blind": false,
+      "id": "de-act-new-mittagessen-wieder",
+      "lang": "de",
+      "ms": 57,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann war das letzte Mittagessen mit Sarah?\nPlan: {\"words\":\"mittagessen sarah\",\"answer\":\"latest\"}\nNow: Das machen wir nächste Woche wieder",
+      "text": "Das machen wir nächste Woche wieder"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: change",
+        "words": "act: change",
+        "days": "act: change",
+        "calendar": "act: change",
+        "kind": "act: change"
+      },
+      "answer": {
+        "act": "change"
+      },
+      "blind": false,
+      "id": "de-act-change-training-donnerstag",
+      "lang": "de",
+      "ms": 59,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann habe ich das nächste Mal Training?\nPlan: {\"words\":\"training\",\"answer\":\"next\"}\nNow: Verschieb das auf Donnerstag",
+      "text": "Verschieb das auf Donnerstag"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "act: change",
+        "words": "act: change",
+        "days": "act: change",
+        "calendar": "act: change",
+        "kind": "act: change"
+      },
+      "answer": {
+        "act": "change"
+      },
+      "blind": false,
+      "id": "de-act-change-friseur-14-uhr",
+      "lang": "de",
+      "ms": 55,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann ist mein nächster Termin beim Friseur?\nPlan: {\"words\":\"friseur\",\"answer\":\"next\"}\nNow: Mach daraus 14 Uhr",
+      "text": "Mach daraus 14 Uhr"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-act-not-loeschen",
+      "lang": "de",
+      "ms": 65,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann habe ich das nächste Mal Training?\nPlan: {\"words\":\"training\",\"answer\":\"next\"}\nNow: Lösch den Termin",
+      "text": "Lösch den Termin"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "nothing",
+        "words": "nothing",
+        "days": "nothing",
+        "calendar": "nothing",
+        "kind": "nothing"
+      },
+      "answer": {
+        "nothingToFind": true
+      },
+      "blind": false,
+      "id": "de-act-not-erste-frage",
+      "lang": "de",
+      "ms": 66,
+      "prompt": "Calendar question as JSON.\nQuestion: Trag einen Zahnarzttermin für Montag ein",
+      "text": "Trag einen Zahnarzttermin für Montag ein"
+    },
+    {
+      "failed": [],
+      "got": {
+        "answer": "count",
+        "calendar": "-",
+        "days": "2026-01-01..2026-12-31",
+        "kind": "-",
+        "words": "zahnarzt"
+      },
+      "answer": {
+        "words": "zahnarzt",
+        "when": "heuer",
+        "answer": "count"
+      },
+      "blind": false,
+      "id": "de-act-noch-eine-frage",
+      "lang": "de",
+      "ms": 116,
+      "prompt": "Calendar question as JSON.\nAsked before: Wann war ich zuletzt beim Zahnarzt?\nPlan: {\"words\":\"zahnarzt\",\"answer\":\"latest\"}\nNow: Und wie oft war das heuer?",
+      "text": "Und wie oft war das heuer?"
+    },
+    {
+      "blind": true,
+      "ok": true
+    },
+    {
+      "blind": true,
+      "ok": true
+    },
+    {
+      "blind": true,
+      "ok": true
+    },
+    {
+      "blind": true,
+      "ok": true
+    },
+    {
+      "blind": true,
+      "ok": true
+    },
+    {
+      "blind": true,
+      "ok": false
+    }
+  ],
+  "pipeline": "tuned",
+  "provider": "openai:v7",
+  "score": {
+    "cases": 104,
+    "fields": {
+      "answer": 108,
+      "words": 106,
+      "days": 108,
+      "calendar": 108,
+      "kind": 106
+    },
+    "total": 111
+  },
+  "settings": "http://127.0.0.1:8090/v1; tuned prompt v6",
+  "sha": "4b92cfce-dirty",
+  "timeZone": "Europe/Vienna",
+  "today": "2026-11-25",
+  "when": "2026-12-10T08:10:16.667Z"
+}
