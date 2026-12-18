@@ -478,8 +478,8 @@ and puts 171 on their day (184). Report:
 `reports/v8/capture-bench-20261218-e12b40ef.json` and v7's beside it.
 
 On v8's 1,325 held-back examples, their labels answered again under the
-four readings, it gives its teacher's answer for 723 of 883 turns once
-said days and times are worked out, for 109 of 132 find-a-time
+four readings, it gives its teacher's answer for 721 of 883 turns once
+said days and times are worked out at the time of day each was said, for 109 of 132 find-a-time
 sentences, for 88 of 120 questions and for 94 of 190 texts or pieces in
 every part. The answers: `reports/v8/held-back-answers.jsonl`.
 
